@@ -315,14 +315,15 @@
       "hours": 10,
       "story": "Der Lieferfahrer Conway sucht eine Adresse an einer geheimnisvollen Strasse, die unter Kentucky verläuft – ein melancholisches, magisch-realistisches Roadmovie in fünf Akten.",
       "hinweis": "Akt I 2013, letzter Akt 2020 (TV Edition auf Konsolen).",
-      "pruefen": [
+      "pruefen": [],
+      "rawgId": 17010,
+      "rawgSlug": "kentucky-route-zero",
+      "cover": "https://media.rawg.io/media/games/177/1775aacedb915b0e0880476530dc87b4.jpg",
+      "bestaetigt": [
         "RAWG: unsichere Zuordnung (kentucky-route-zero) – Jahr 2020 statt 2013",
         "RAWG: Jahr 2020 (Liste 2013)",
         "RAWG: Plattform nicht bei RAWG gelistet: Xbox One"
-      ],
-      "rawgId": 17010,
-      "rawgSlug": "kentucky-route-zero",
-      "cover": "https://media.rawg.io/media/games/177/1775aacedb915b0e0880476530dc87b4.jpg"
+      ]
     },
     {
       "id": "13-sentinels-aegis-rim",
@@ -626,17 +627,14 @@
       "hours": 12,
       "story": "Inmitten der Zombie-Apokalypse nimmt der verurteilte Lee das Waisenmädchen Clementine unter seine Fittiche. Jede Entscheidung prägt ihre Beziehung.",
       "hinweis": "Survival-Setting, Schwerpunkt klar auf Charakteren und Entscheidungen.",
-      "pruefen": [
-        "RAWG: unsichere Zuordnung (the-escapists-the-walking-dead) – Name weicht ab („The Escapists: The Walking Dead“); Jahr 2015 statt 2012",
-        "RAWG: Jahr 2015 (Liste 2012)",
-        "RAWG: Plattform nicht bei RAWG gelistet: Nintendo Switch"
-      ],
-      "rawgId": 2812,
-      "rawgSlug": "the-escapists-the-walking-dead",
-      "cover": "https://media.rawg.io/media/screenshots/1bb/1bb3b63a28ceb5d2a512e4726de05cfc.jpg",
+      "pruefen": [],
+      "rawgId": 23027,
+      "rawgSlug": "the-walking-dead",
+      "cover": "https://media.rawg.io/media/games/8d6/8d69eb6c32ed6acfd75f82d532144993.jpg",
       "bestaetigt": [
         "RAWG: unsichere Zuordnung (the-walking-dead) – Name weicht ab („The Walking Dead: Season 1“)"
-      ]
+      ],
+      "rawgSlugFix": "the-walking-dead"
     },
     {
       "id": "return-of-the-obra-dinn",
@@ -2306,12 +2304,13 @@
       "genre": "Koop-Adventure",
       "hours": 6,
       "story": "Zwei Häftlinge planen gemeinsam den Ausbruch – ein Abenteuer, das nur zu zweit gespielt werden kann.",
-      "pruefen": [
-        "RAWG: unsichere Zuordnung (a-way-out-2018) – ähnlicher Kandidat „Way Out (VR)“ (2018)"
-      ],
+      "pruefen": [],
       "rawgId": 50778,
       "rawgSlug": "a-way-out-2018",
-      "cover": "https://media.rawg.io/media/games/473/473bd9a5e9522629d6cb28b701fb836a.jpg"
+      "cover": "https://media.rawg.io/media/games/473/473bd9a5e9522629d6cb28b701fb836a.jpg",
+      "bestaetigt": [
+        "RAWG: unsichere Zuordnung (a-way-out-2018) – ähnlicher Kandidat „Way Out (VR)“ (2018)"
+      ]
     },
     {
       "id": "hades-ii",
@@ -2534,12 +2533,14 @@
       "hours": 15,
       "story": "Kris und Susie stürzen in eine geheimnisvolle Dunkle Welt und erfahren von einer Prophezeiung über das Gleichgewicht von Licht und Dunkelheit.",
       "pruefen": [
-        "Jahr: Kapitel 1 2018, Vollversion (Kap. 1–4) 2025; PS5/Switch 2 – prüfen",
-        "RAWG: unsichere Zuordnung (deltarune) – ähnlicher Kandidat „DELTARUNE“ (?)"
+        "Jahr: Kapitel 1 2018, Vollversion (Kap. 1–4) 2025; PS5/Switch 2 – prüfen"
       ],
       "rawgId": 667350,
       "rawgSlug": "deltarune",
-      "cover": "https://media.rawg.io/media/games/7a9/7a907fb5e158c8dc34e783d9c22674c3.jpg"
+      "cover": "https://media.rawg.io/media/games/7a9/7a907fb5e158c8dc34e783d9c22674c3.jpg",
+      "bestaetigt": [
+        "RAWG: unsichere Zuordnung (deltarune) – ähnlicher Kandidat „DELTARUNE“ (?)"
+      ]
     },
     {
       "id": "a-space-for-the-unbound",
@@ -3739,12 +3740,13 @@
       "genre": "Action-Adventure",
       "hours": 30,
       "story": "Ex-Anwalt Takayuki Yagami ermittelt als Privatdetektiv in Kamurocho gegen einen Serienmörder.",
-      "pruefen": [
-        "RAWG: unsichere Zuordnung (judgment-2) – ähnlicher Kandidat „Judgment (2019)“ (2019)"
-      ],
+      "pruefen": [],
       "rawgId": 630676,
       "rawgSlug": "judgment-2",
-      "cover": "https://media.rawg.io/media/games/338/33848ebb15683ea022c08f39f01b810f.jpg"
+      "cover": "https://media.rawg.io/media/games/338/33848ebb15683ea022c08f39f01b810f.jpg",
+      "bestaetigt": [
+        "RAWG: unsichere Zuordnung (judgment-2) – ähnlicher Kandidat „Judgment (2019)“ (2019)"
+      ]
     },
     {
       "id": "lost-judgment",

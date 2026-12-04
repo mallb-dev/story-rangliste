@@ -1,30 +1,23 @@
 # Prüfliste RAWG-Abgleich
 
-Stand: 2026-12-04 23:07 UTC · 205 Titel
+Stand: 2026-12-04 23:10 UTC · 205 Titel
 
 ## Nicht gefunden (0)
 
 _keine_
 
-## Unsichere Zuordnungen (5)
+## Unsichere Zuordnungen (0)
 
-- **Kentucky Route Zero (2013) `kentucky-route-zero`** – unsichere Zuordnung (kentucky-route-zero) – Jahr 2020 statt 2013
-- **The Walking Dead (Telltale, Staffel 1) (2012) `the-walking-dead-telltale`** – unsichere Zuordnung (the-escapists-the-walking-dead) – Name weicht ab („The Escapists: The Walking Dead“); Jahr 2015 statt 2012
-- **A Way Out (2018) `a-way-out`** – unsichere Zuordnung (a-way-out-2018) – ähnlicher Kandidat „Way Out (VR)“ (2018)
-- **Deltarune (2018) `deltarune`** – unsichere Zuordnung (deltarune) – ähnlicher Kandidat „DELTARUNE“ (?)
-- **Judgment (2018) `judgment`** – unsichere Zuordnung (judgment-2) – ähnlicher Kandidat „Judgment (2019)“ (2019)
+_keine_
 
-## Abweichung Erscheinungsjahr (2)
+## Abweichung Erscheinungsjahr (0)
 
-- **Kentucky Route Zero (2013) `kentucky-route-zero`** – Jahr 2020 (Liste 2013)
-- **The Walking Dead (Telltale, Staffel 1) (2012) `the-walking-dead-telltale`** – Jahr 2015 (Liste 2012)
+_keine_
 
-## Abweichung Plattformen (19)
+## Abweichung Plattformen (17)
 
-- **Kentucky Route Zero (2013) `kentucky-route-zero`** – Plattform nicht bei RAWG gelistet: Xbox One
 - **Final Fantasy VII Remake (2020) `final-fantasy-vii-remake`** – Plattform nicht bei RAWG gelistet: Xbox Series X|S
 - **Cyberpunk 2077 (2020) `cyberpunk-2077`** – zusätzlich bei RAWG gelistet: Nintendo Switch
-- **The Walking Dead (Telltale, Staffel 1) (2012) `the-walking-dead-telltale`** – Plattform nicht bei RAWG gelistet: Nintendo Switch
 - **Death Stranding 2: On the Beach (2025) `death-stranding-2`** – zusätzlich bei RAWG gelistet: PC
 - **Star Wars Jedi: Fallen Order (2019) `star-wars-jedi-fallen-order`** – Plattform nicht bei RAWG gelistet: Xbox Series X|S
 - **Pathfinder: Wrath of the Righteous (2021) `pathfinder-wrath-of-the-righteous`** – zusätzlich bei RAWG gelistet: Nintendo Switch

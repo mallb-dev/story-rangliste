@@ -362,16 +362,15 @@
       "hours": 33,
       "story": "In der Megastadt Midgar schliesst sich der Ex-Elitesoldat Cloud der Widerstandsgruppe AVALANCHE an, die gegen den mächtigen Energiekonzern Shinra kämpft.",
       "typ": "remake",
-      "pruefen": [
-        "Plattformen Switch 2 und Xbox Series X|S (Intergrade, angekündigt für Januar 2026) – Erscheinen prüfen",
-        "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
-      ],
+      "pruefen": [],
       "rawgId": 259801,
       "rawgSlug": "final-fantasy-vii-remake",
       "cover": "https://media.rawg.io/media/games/d89/d89bd0cf4fcdc10820892980cbba0f49.jpg",
       "bestaetigt": [
-        "RAWG: unsichere Zuordnung (final-fantasy-vii-remake) – Name weicht ab („Final Fantasy VII“)"
-      ]
+        "RAWG: unsichere Zuordnung (final-fantasy-vii-remake) – Name weicht ab („Final Fantasy VII“)",
+        "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
+      ],
+      "hinweis": "Switch 2/Xbox Series als „Intergrade“ (Januar 2026)."
     },
     {
       "id": "life-is-strange",
@@ -412,12 +411,13 @@
       "genre": "Action-Rollenspiel",
       "hours": 25,
       "story": "In Night City jagt der Söldner V einem Implantat hinterher, das Unsterblichkeit verspricht – und muss sich plötzlich den Kopf mit einem legendären Rockerboy teilen.",
-      "pruefen": [
-        "RAWG: zusätzlich bei RAWG gelistet: Nintendo Switch"
-      ],
+      "pruefen": [],
       "rawgId": 41494,
       "rawgSlug": "cyberpunk-2077",
-      "cover": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg"
+      "cover": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: Nintendo Switch"
+      ]
     },
     {
       "id": "firewatch",
@@ -1025,12 +1025,11 @@
       "story": "Ein Schüler entdeckt die verborgene „Dunkle Stunde“ zwischen zwei Tagen und kämpft mit Mitschülern gegen Schatten, die sich von Menschen nähren.",
       "typ": "remake",
       "hinweis": "Remake von Persona 3 (2006).",
-      "pruefen": [
-        "Plattform Switch 2 (angekündigt für 2025) – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 962676,
       "rawgSlug": "persona-3-reload",
-      "cover": "https://media.rawg.io/media/games/29a/29a78d7b6be61673c910d588bf188e2c.jpg"
+      "cover": "https://media.rawg.io/media/games/29a/29a78d7b6be61673c910d588bf188e2c.jpg",
+      "bestaetigt": []
     },
     {
       "id": "fire-emblem-three-houses",
@@ -1167,12 +1166,11 @@
       "genre": "Action-Rollenspiel",
       "hours": 35,
       "story": "In Valisthea entscheiden mächtige Esper über Kriege. Clive Rosfield schwört Rache für eine Tragödie, die seine Familie zerstört hat.",
-      "pruefen": [
-        "Plattform Xbox Series X|S (2025) – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 494382,
       "rawgSlug": "final-fantasy-xvi",
-      "cover": "https://media.rawg.io/media/games/22e/22e68bb62b3013283972cecf98ed51dc.jpg"
+      "cover": "https://media.rawg.io/media/games/22e/22e68bb62b3013283972cecf98ed51dc.jpg",
+      "bestaetigt": []
     },
     {
       "id": "deus-ex-human-revolution",
@@ -1219,17 +1217,20 @@
       "title": "Death Stranding 2: On the Beach",
       "year": 2025,
       "platforms": [
+        "PC",
         "PS5"
       ],
       "genre": "Action-Adventure",
       "hours": 40,
       "story": "Sam Porter Bridges bricht erneut auf, um zersplitterte Gemeinschaften miteinander zu verbinden – diesmal jenseits der Grenzen Amerikas.",
-      "pruefen": [
-        "RAWG: zusätzlich bei RAWG gelistet: PC"
-      ],
+      "pruefen": [],
       "rawgId": 891532,
       "rawgSlug": "death-stranding-2",
-      "cover": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg"
+      "cover": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg",
+      "hinweis": "PC seit März 2026.",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: PC"
+      ]
     },
     {
       "id": "wolfenstein-ii",
@@ -1287,12 +1288,13 @@
       "genre": "Action-Adventure",
       "hours": 20,
       "story": "Fünf Jahre nach der Order 66 versteckt sich der junge Padawan Cal Kestis vor dem Imperium – bis er beschliesst, das Erbe der Jedi zu retten.",
-      "pruefen": [
-        "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
-      ],
+      "pruefen": [],
       "rawgId": 257201,
       "rawgSlug": "jedi-the-fallen-order",
-      "cover": "https://media.rawg.io/media/games/559/559bc0768f656ad0c63c54b80a82d680.jpg"
+      "cover": "https://media.rawg.io/media/games/559/559bc0768f656ad0c63c54b80a82d680.jpg",
+      "bestaetigt": [
+        "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
+      ]
     },
     {
       "id": "it-takes-two",
@@ -1689,12 +1691,13 @@
       "genre": "Rollenspiel",
       "hours": 80,
       "story": "Dämonen aus dem Abyss überrennen das Land. Als Befehlshaber eines Kreuzzugs entscheidest du, welchen mythischen Pfad du einschlägst.",
-      "pruefen": [
-        "RAWG: zusätzlich bei RAWG gelistet: Nintendo Switch"
-      ],
+      "pruefen": [],
       "rawgId": 409575,
       "rawgSlug": "pathfinder-wrath-of-the-righteous",
-      "cover": "https://media.rawg.io/media/games/a20/a203f3f5d667e04ce4a2c482c7be3a47.jpg"
+      "cover": "https://media.rawg.io/media/games/a20/a203f3f5d667e04ce4a2c482c7be3a47.jpg",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: Nintendo Switch"
+      ]
     },
     {
       "id": "dragon-age-inquisition",
@@ -2040,12 +2043,14 @@
       "hours": 7,
       "story": "Die keltische Kriegerin Senua reist in eine nordische Unterwelt, um die Seele ihres Geliebten zu retten – begleitet von den Stimmen in ihrem Kopf.",
       "pruefen": [
-        "Horror-Grenzfall: intensive Darstellung einer Psychose – Eignung prüfen",
-        "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
+        "Horror-Grenzfall: intensive Darstellung einer Psychose – Eignung bitte selbst entscheiden"
       ],
       "rawgId": 12536,
       "rawgSlug": "hellblade-senuas-sacrifice",
-      "cover": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg"
+      "cover": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg",
+      "bestaetigt": [
+        "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
+      ]
     },
     {
       "id": "senuas-saga-hellblade-ii",
@@ -2061,11 +2066,12 @@
       "hours": 8,
       "story": "Senua reist nach Island, um ihr Volk vor Sklavenhändlern und Riesen zu schützen.",
       "pruefen": [
-        "Horror-Grenzfall wie Teil 1 – Eignung prüfen"
+        "Horror-Grenzfall wie Teil 1 – Eignung bitte selbst entscheiden"
       ],
       "rawgId": 398401,
       "rawgSlug": "senuas-saga-hellblade-ii",
-      "cover": "https://media.rawg.io/media/games/b5c/b5ced2e44396160e62ff8d70e3adda71.jpg"
+      "cover": "https://media.rawg.io/media/games/b5c/b5ced2e44396160e62ff8d70e3adda71.jpg",
+      "bestaetigt": []
     },
     {
       "id": "uncharted-the-lost-legacy",
@@ -2205,13 +2211,14 @@
       "genre": "Action-Adventure",
       "hours": 25,
       "story": "Fünf Jahre später kämpft Cal Kestis noch immer gegen das Imperium – und muss entscheiden, wie weit er für seine Sache zu gehen bereit ist.",
-      "pruefen": [
-        "Plattformen PS4/Xbox One (Portierung 2025) – prüfen",
-        "RAWG: Plattform nicht bei RAWG gelistet: PS4, Xbox One"
-      ],
+      "pruefen": [],
       "rawgId": 793647,
       "rawgSlug": "star-wars-jedi-survivor",
-      "cover": "https://media.rawg.io/media/games/3e4/3e43e29ae126ef951842393f5ff7f33a.jpg"
+      "cover": "https://media.rawg.io/media/games/3e4/3e43e29ae126ef951842393f5ff7f33a.jpg",
+      "hinweis": "PS4/Xbox One seit September 2024.",
+      "bestaetigt": [
+        "RAWG: Plattform nicht bei RAWG gelistet: PS4, Xbox One"
+      ]
     },
     {
       "id": "spider-man-miles-morales",
@@ -2319,19 +2326,22 @@
       "year": 2025,
       "platforms": [
         "PC",
+        "Xbox Series X|S",
+        "PS5",
         "Nintendo Switch",
         "Nintendo Switch 2"
       ],
       "genre": "Roguelike",
       "hours": 25,
       "story": "Melinoë, Prinzessin der Unterwelt, zieht gegen den Titanen der Zeit in den Kampf, der ihre Familie gefangen hält.",
-      "hinweis": "Early Access 2024, Vollversion 2025.",
-      "pruefen": [
-        "RAWG: zusätzlich bei RAWG gelistet: Xbox Series X|S"
-      ],
+      "hinweis": "Early Access 2024, Vollversion 2025. PS5/Xbox Series seit April 2026.",
+      "pruefen": [],
       "rawgId": 891238,
       "rawgSlug": "hades-ii",
-      "cover": "https://media.rawg.io/media/games/8fd/8fd2e8317849fd265ad8781c324d4ec2.jpg"
+      "cover": "https://media.rawg.io/media/games/8fd/8fd2e8317849fd265ad8781c324d4ec2.jpg",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: Xbox Series X|S"
+      ]
     },
     {
       "id": "ori-and-the-will-of-the-wisps",
@@ -2427,12 +2437,13 @@
       "genre": "Adventure",
       "hours": 10,
       "story": "Hund Pizza erbt den magischen Pinsel der grossen Malerin Chicory und muss eine farblos gewordene Welt neu bemalen.",
-      "pruefen": [
-        "RAWG: Plattform nicht bei RAWG gelistet: PS5, Xbox One, Xbox Series X|S"
-      ],
+      "pruefen": [],
       "rawgId": 364990,
       "rawgSlug": "chicory-a-colorful-tale",
-      "cover": "https://media.rawg.io/media/games/710/71095dec34962a167121a9d67838818f.jpg"
+      "cover": "https://media.rawg.io/media/games/710/71095dec34962a167121a9d67838818f.jpg",
+      "bestaetigt": [
+        "RAWG: Plattform nicht bei RAWG gelistet: PS5, Xbox One, Xbox Series X|S"
+      ]
     },
     {
       "id": "unpacking",
@@ -2469,12 +2480,12 @@
       "genre": "Adventure",
       "hours": 0.5,
       "story": "Die 25-jährige Florence verliebt sich zum ersten Mal – eine kurze interaktive Graphic Novel über Liebe und Selbstfindung.",
-      "pruefen": [
-        "Jahr: 2018 = Mobile-Release; PC/Switch erst 2020 – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 52176,
       "rawgSlug": "florence",
-      "cover": "https://media.rawg.io/media/games/a52/a52908e971191d326caba0bf9857b856.jpg"
+      "cover": "https://media.rawg.io/media/games/a52/a52908e971191d326caba0bf9857b856.jpg",
+      "hinweis": "Erstveröffentlichung 2018 (iOS); PC/Switch seit 2020.",
+      "bestaetigt": []
     },
     {
       "id": "coffee-talk",
@@ -2532,15 +2543,14 @@
       "genre": "Rollenspiel",
       "hours": 15,
       "story": "Kris und Susie stürzen in eine geheimnisvolle Dunkle Welt und erfahren von einer Prophezeiung über das Gleichgewicht von Licht und Dunkelheit.",
-      "pruefen": [
-        "Jahr: Kapitel 1 2018, Vollversion (Kap. 1–4) 2025; PS5/Switch 2 – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 667350,
       "rawgSlug": "deltarune",
       "cover": "https://media.rawg.io/media/games/7a9/7a907fb5e158c8dc34e783d9c22674c3.jpg",
       "bestaetigt": [
         "RAWG: unsichere Zuordnung (deltarune) – ähnlicher Kandidat „DELTARUNE“ (?)"
-      ]
+      ],
+      "hinweis": "Kapitel 1 seit 2018; Vollversion (Kapitel 1–4) Juni 2025."
     },
     {
       "id": "a-space-for-the-unbound",
@@ -2611,14 +2621,16 @@
       "year": 2022,
       "platforms": [
         "PC",
+        "Xbox Series X|S",
+        "Xbox One",
+        "PS4",
+        "PS5",
         "Nintendo Switch"
       ],
       "genre": "Puzzle-Adventure",
       "hours": 8,
       "story": "Über Jahrzehnte hinweg untersuchst du eine Reihe rätselhafter Todesfälle, die alle mit einem goldenen Götzenbild verbunden sind.",
-      "pruefen": [
-        "Weitere Konsolen (PS/Xbox) – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 806954,
       "rawgSlug": "the-case-of-the-golden-idol",
       "cover": "https://media.rawg.io/media/games/a0b/a0bccdd3b0bf8f6a18757f46e74c214a.jpg",
@@ -2636,19 +2648,19 @@
         "PS4",
         "PS5",
         "Xbox One",
-        "Xbox Series X|S",
-        "Nintendo Switch"
+        "Xbox Series X|S"
       ],
       "genre": "Adventure",
       "hours": 5,
       "story": "Kay kehrt nach dem Tod ihrer Mutter in die Industrievorstädte Louisianas zurück und sucht ihren verschwundenen Bruder.",
-      "pruefen": [
-        "Konsolenfassungen (2023) – prüfen",
-        "RAWG: Plattform nicht bei RAWG gelistet: PS4, PS5, Xbox One, Nintendo Switch"
-      ],
+      "pruefen": [],
       "rawgId": 573277,
       "rawgSlug": "norco",
-      "cover": "https://media.rawg.io/media/games/b23/b23e516c7c846435b9e7708a73207b67.jpg"
+      "cover": "https://media.rawg.io/media/games/b23/b23e516c7c846435b9e7708a73207b67.jpg",
+      "hinweis": "Konsolen seit November 2022.",
+      "bestaetigt": [
+        "RAWG: Plattform nicht bei RAWG gelistet: PS4, PS5, Xbox One, Nintendo Switch"
+      ]
     },
     {
       "id": "citizen-sleeper-2",
@@ -2679,20 +2691,21 @@
       "year": 2023,
       "platforms": [
         "PC",
-        "Nintendo Switch",
+        "Xbox Series X|S",
+        "Xbox One",
         "PS5",
-        "Xbox Series X|S"
+        "Nintendo Switch"
       ],
       "genre": "Narratives Kochspiel",
       "hours": 1.5,
       "story": "Eine indische Familie wandert in den 1980er-Jahren nach Kanada aus – erzählt über das Nachkochen verlorener Familienrezepte.",
-      "pruefen": [
-        "Plattformen – prüfen",
-        "RAWG: Plattform nicht bei RAWG gelistet: PS5"
-      ],
+      "pruefen": [],
       "rawgId": 879558,
       "rawgSlug": "venba",
-      "cover": "https://media.rawg.io/media/games/1f7/1f7b6fd6bc2c69b9f3737222bbf0522b.jpg"
+      "cover": "https://media.rawg.io/media/games/1f7/1f7b6fd6bc2c69b9f3737222bbf0522b.jpg",
+      "bestaetigt": [
+        "RAWG: Plattform nicht bei RAWG gelistet: PS5"
+      ]
     },
     {
       "id": "heavens-vault",
@@ -2799,12 +2812,12 @@
       "genre": "Interaktive Fiktion",
       "hours": 10,
       "story": "Als Diener Passepartout reist du mit Phileas Fogg in 80 Tagen um eine Steampunk-Welt.",
-      "pruefen": [
-        "Jahr: 2014 = Mobile-Release; PC 2015 – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 995,
       "rawgSlug": "80-days",
-      "cover": "https://media.rawg.io/media/games/27b/27b3a098c6756a80842501fedf61ddc8.jpg"
+      "cover": "https://media.rawg.io/media/games/27b/27b3a098c6756a80842501fedf61ddc8.jpg",
+      "hinweis": "Erstveröffentlichung 2014 (iOS); PC seit 2015.",
+      "bestaetigt": []
     },
     {
       "id": "thimbleweed-park",
@@ -2896,18 +2909,21 @@
       "year": 2025,
       "platforms": [
         "PC",
-        "PS5"
+        "PS5",
+        "Nintendo Switch",
+        "Nintendo Switch 2"
       ],
       "genre": "Adventure",
       "hours": 8,
       "story": "Ein Superheld, der seine Kräfte verloren hat, koordiniert als Einsatzleiter eine Truppe chaotischer Ex-Schurken.",
-      "pruefen": [
-        "Plattformen/Jahr – prüfen",
-        "RAWG: zusätzlich bei RAWG gelistet: Nintendo Switch"
-      ],
+      "pruefen": [],
       "rawgId": 337273,
       "rawgSlug": "dispatch-2",
-      "cover": "https://media.rawg.io/media/games/2f6/2f6c45362818859574ac0e37edf3d3c4.jpg"
+      "cover": "https://media.rawg.io/media/games/2f6/2f6c45362818859574ac0e37edf3d3c4.jpg",
+      "hinweis": "Switch/Switch 2 seit Januar 2026.",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: Nintendo Switch"
+      ]
     },
     {
       "id": "south-of-midnight",
@@ -2952,17 +2968,18 @@
       "platforms": [
         "PC",
         "Xbox Series X|S",
-        "PS5"
+        "PS5",
+        "Nintendo Switch 2"
       ],
       "genre": "Action-Adventure",
       "hours": 15,
       "story": "1937 reist Indiana Jones um die Welt, um vor den Nazis das Geheimnis eines Rings uralter Kultstätten zu lüften.",
-      "pruefen": [
-        "Plattform Switch 2 (angekündigt 2026) nicht eingetragen – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 975393,
       "rawgSlug": "indiana-jones-and-the-great-circle",
-      "cover": "https://media.rawg.io/media/games/824/824c0f8d6a591ef5828d7546664fc87c.jpg"
+      "cover": "https://media.rawg.io/media/games/824/824c0f8d6a591ef5828d7546664fc87c.jpg",
+      "hinweis": "Switch 2 seit Mai 2026.",
+      "bestaetigt": []
     },
     {
       "id": "banishers-ghosts-of-new-eden",
@@ -2989,19 +3006,22 @@
       "year": 2021,
       "platforms": [
         "PC",
+        "Xbox Series X|S",
+        "Xbox One",
         "PS4",
         "PS5"
       ],
       "genre": "Action-Adventure",
       "hours": 10,
       "story": "Die junge Geisterführerin Kena hilft verlorenen Seelen loszulassen und sucht einen heiligen Bergschrein.",
-      "pruefen": [
-        "Xbox-Fassung – prüfen",
-        "RAWG: zusätzlich bei RAWG gelistet: Xbox Series X|S"
-      ],
+      "pruefen": [],
       "rawgId": 452635,
       "rawgSlug": "kena-bridge-of-spirits",
-      "cover": "https://media.rawg.io/media/games/91d/91ddeef8d5ebee7f21faa89efa0f2201.jpg"
+      "cover": "https://media.rawg.io/media/games/91d/91ddeef8d5ebee7f21faa89efa0f2201.jpg",
+      "hinweis": "Xbox seit August 2024.",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: Xbox Series X|S"
+      ]
     },
     {
       "id": "titanfall-2",
@@ -3227,21 +3247,21 @@
       "title": "Trails in the Sky 1st Chapter",
       "year": 2025,
       "platforms": [
-        "Nintendo Switch",
+        "PC",
         "PS5",
-        "PC"
+        "Nintendo Switch",
+        "Nintendo Switch 2"
       ],
       "genre": "Rundenbasiertes Rollenspiel",
       "hours": 35,
       "story": "Estelle und ihr Adoptivbruder Joshua beginnen ihre Ausbildung als Bracer und reisen durch das Königreich Liberl.",
       "typ": "remake",
       "hinweis": "Remake von Trails in the Sky (2004).",
-      "pruefen": [
-        "Plattformen (inkl. Switch 2) – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 999295,
       "rawgSlug": "trails-in-the-sky-1st-chapter",
-      "cover": "https://media.rawg.io/media/screenshots/aae/aaee2d143052bfafe7cae5806587485d.jpg"
+      "cover": "https://media.rawg.io/media/screenshots/aae/aaee2d143052bfafe7cae5806587485d.jpg",
+      "bestaetigt": []
     },
     {
       "id": "pillars-of-eternity",
@@ -3333,13 +3353,14 @@
       "genre": "Action-Rollenspiel",
       "hours": 27,
       "story": "200 Jahre nach dem Atomkrieg steigt ein Überlebender aus Vault 111 und sucht im Ödland von Boston nach seinem entführten Sohn.",
-      "pruefen": [
-        "PS5/Xbox Series: Next-Gen-Update (2024) – prüfen",
-        "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
-      ],
+      "pruefen": [],
       "rawgId": 3070,
       "rawgSlug": "fallout-4",
-      "cover": "https://media.rawg.io/media/games/d82/d82990b9c67ba0d2d09d4e6fa88885a7.jpg"
+      "cover": "https://media.rawg.io/media/games/d82/d82990b9c67ba0d2d09d4e6fa88885a7.jpg",
+      "hinweis": "PS5/Xbox Series: native Versionen per Next-Gen-Update (April 2024).",
+      "bestaetigt": [
+        "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
+      ]
     },
     {
       "id": "dishonored",
@@ -3656,19 +3677,21 @@
       "year": 2024,
       "platforms": [
         "PC",
-        "PS5",
         "Xbox Series X|S",
+        "PS4",
+        "PS5",
         "Nintendo Switch"
       ],
       "genre": "Adventure",
       "hours": 5,
       "story": "Alba und die junge Wölfin Neva wachsen über vier Jahreszeiten zusammen auf, während eine Dunkelheit die Welt verschlingt.",
-      "pruefen": [
-        "RAWG: zusätzlich bei RAWG gelistet: PS4"
-      ],
+      "pruefen": [],
       "rawgId": 961206,
       "rawgSlug": "neva-2",
-      "cover": "https://media.rawg.io/media/games/5eb/5eb783656623aa13d6fc65e470dd5dba.jpg"
+      "cover": "https://media.rawg.io/media/games/5eb/5eb783656623aa13d6fc65e470dd5dba.jpg",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: PS4"
+      ]
     },
     {
       "id": "star-wars-the-old-republic",
@@ -3681,12 +3704,12 @@
       "genre": "MMORPG",
       "hours": 40,
       "story": "Acht Klassengeschichten im Krieg zwischen Galaktischer Republik und Sith-Imperium, Jahrtausende vor den Filmen.",
-      "pruefen": [
-        "Spielzeit (pro Klassengeschichte) – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 38965,
       "rawgSlug": "star-wars-the-old-republic",
-      "cover": "https://media.rawg.io/media/games/baa/baac774072d6319a166a453b8b3506df.jpg"
+      "cover": "https://media.rawg.io/media/games/baa/baac774072d6319a166a453b8b3506df.jpg",
+      "hinweis": "Spielzeit = grobe Schätzung pro Klassengeschichte.",
+      "bestaetigt": []
     },
     {
       "id": "yakuza-kiwami-2",
@@ -3901,18 +3924,22 @@
       "year": 2018,
       "platforms": [
         "PC",
-        "Nintendo Switch",
-        "PS4"
+        "Xbox Series X|S",
+        "Xbox One",
+        "PS4",
+        "PS5",
+        "Nintendo Switch"
       ],
       "genre": "Plattformer",
       "hours": 4,
       "story": "Eine junge Frau verarbeitet in einer aquarellartigen Welt Schmerz und Verlust – fast ganz ohne Worte.",
-      "pruefen": [
-        "RAWG: zusätzlich bei RAWG gelistet: PS5, Xbox One, Xbox Series X|S"
-      ],
+      "pruefen": [],
       "rawgId": 59313,
       "rawgSlug": "gris",
-      "cover": "https://media.rawg.io/media/games/51c/51c430f1795c79b78f863a9f22dc422d.jpg"
+      "cover": "https://media.rawg.io/media/games/51c/51c430f1795c79b78f863a9f22dc422d.jpg",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: PS5, Xbox One, Xbox Series X|S"
+      ]
     },
     {
       "id": "elden-ring",
@@ -3921,20 +3948,21 @@
       "year": 2022,
       "platforms": [
         "PC",
+        "Xbox Series X|S",
+        "Xbox One",
         "PS4",
         "PS5",
-        "Xbox One",
-        "Xbox Series X|S"
+        "Nintendo Switch 2"
       ],
       "genre": "Action-Rollenspiel",
       "hours": 55,
       "story": "Als Befleckter kehrst du ins Zwischenland zurück, um den zerbrochenen Eldenring wiederherzustellen und Eldenfürst zu werden.",
-      "pruefen": [
-        "Switch-2-Fassung nicht eingetragen – prüfen"
-      ],
+      "pruefen": [],
       "rawgId": 326243,
       "rawgSlug": "elden-ring",
-      "cover": "https://media.rawg.io/media/games/b29/b294fdd866dcdb643e7bab370a552855.jpg"
+      "cover": "https://media.rawg.io/media/games/b29/b294fdd866dcdb643e7bab370a552855.jpg",
+      "hinweis": "Switch 2 („Tarnished Edition“) seit August 2026.",
+      "bestaetigt": []
     },
     {
       "id": "sekiro",
@@ -4038,18 +4066,23 @@
       "year": 2018,
       "platforms": [
         "PC",
-        "PS4"
+        "Xbox Series X|S",
+        "Xbox One",
+        "PS4",
+        "Nintendo Switch"
       ],
       "genre": "Action-Rollenspiel",
       "hours": 35,
       "story": "Der junge König Evan wird aus seinem Reich vertrieben und will ein neues Königreich gründen, in dem alle glücklich leben.",
       "pruefen": [
-        "Switch-Fassung – prüfen",
-        "RAWG: zusätzlich bei RAWG gelistet: Xbox One, Xbox Series X|S, Nintendo Switch"
+        "Switch-Fassung nur über Bandai-Namco-Seite belegt – prüfen"
       ],
       "rawgId": 29180,
       "rawgSlug": "ni-no-kuni-ii-revenant-kingdom",
-      "cover": "https://media.rawg.io/media/games/b92/b924c4beeed6617201d5d91511cfcf8e.jpg"
+      "cover": "https://media.rawg.io/media/games/b92/b924c4beeed6617201d5d91511cfcf8e.jpg",
+      "bestaetigt": [
+        "RAWG: zusätzlich bei RAWG gelistet: Xbox One, Xbox Series X|S, Nintendo Switch"
+      ]
     },
     {
       "id": "shadow-of-the-tomb-raider",

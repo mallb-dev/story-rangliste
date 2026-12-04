@@ -36,6 +36,7 @@ Angaben in der Liste (Jahr, Plattformen) werden **nie** überschrieben. Abweichu
 Korrigieren:
 - **Falsche Zuordnung** (z. B. Original statt Remake): beim Spiel `"rawgSlugFix": "<slug>"` eintragen (Slug = letzter Teil der RAWG-URL) und Workflow erneut starten.
 - **Falsches Jahr/Plattform in der Liste:** in `games.json` korrigieren, Workflow erneut starten (die `RAWG:`-Hinweise werden neu berechnet).
+- **Hinweis ist geprüft und in Ordnung** (z. B. RAWG kennt eine spätere Portierung nicht): exakten `RAWG: …`-Text aus `pruefen` in das Feld `"bestaetigt": [ … ]` verschieben – er wird künftig nicht mehr gemeldet.
 - Manuelle Hinweise (ohne `RAWG:`-Präfix) bleiben erhalten, bis du sie selbst löschst.
 
 ## Pool erweitern

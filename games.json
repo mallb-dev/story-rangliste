@@ -316,13 +316,13 @@
       "story": "Der Lieferfahrer Conway sucht eine Adresse an einer geheimnisvollen Strasse, die unter Kentucky verläuft – ein melancholisches, magisch-realistisches Roadmovie in fünf Akten.",
       "hinweis": "Akt I 2013, letzter Akt 2020 (TV Edition auf Konsolen).",
       "pruefen": [
-        "RAWG: unsichere Zuordnung (kentucky-route-zero-itch) – Name weicht ab („Kentucky Route Zero (itch)“); Jahr 2016 statt 2013",
-        "RAWG: Jahr 2016 (Liste 2013)",
-        "RAWG: Plattform nicht bei RAWG gelistet: PS4, Xbox One, Nintendo Switch"
+        "RAWG: unsichere Zuordnung (kentucky-route-zero) – Jahr 2020 statt 2013",
+        "RAWG: Jahr 2020 (Liste 2013)",
+        "RAWG: Plattform nicht bei RAWG gelistet: Xbox One"
       ],
-      "rawgId": 91496,
-      "rawgSlug": "kentucky-route-zero-itch",
-      "cover": "https://media.rawg.io/media/screenshots/e92/e92bc4e2d1c3618e81783d25891eac6b.jpg"
+      "rawgId": 17010,
+      "rawgSlug": "kentucky-route-zero",
+      "cover": "https://media.rawg.io/media/games/177/1775aacedb915b0e0880476530dc87b4.jpg"
     },
     {
       "id": "13-sentinels-aegis-rim",
@@ -626,10 +626,14 @@
       "hours": 12,
       "story": "Inmitten der Zombie-Apokalypse nimmt der verurteilte Lee das Waisenmädchen Clementine unter seine Fittiche. Jede Entscheidung prägt ihre Beziehung.",
       "hinweis": "Survival-Setting, Schwerpunkt klar auf Charakteren und Entscheidungen.",
-      "pruefen": [],
-      "rawgId": 23027,
-      "rawgSlug": "the-walking-dead",
-      "cover": "https://media.rawg.io/media/games/8d6/8d69eb6c32ed6acfd75f82d532144993.jpg",
+      "pruefen": [
+        "RAWG: unsichere Zuordnung (the-escapists-the-walking-dead) – Name weicht ab („The Escapists: The Walking Dead“); Jahr 2015 statt 2012",
+        "RAWG: Jahr 2015 (Liste 2012)",
+        "RAWG: Plattform nicht bei RAWG gelistet: Nintendo Switch"
+      ],
+      "rawgId": 2812,
+      "rawgSlug": "the-escapists-the-walking-dead",
+      "cover": "https://media.rawg.io/media/screenshots/1bb/1bb3b63a28ceb5d2a512e4726de05cfc.jpg",
       "bestaetigt": [
         "RAWG: unsichere Zuordnung (the-walking-dead) – Name weicht ab („The Walking Dead: Season 1“)"
       ]
@@ -2302,7 +2306,9 @@
       "genre": "Koop-Adventure",
       "hours": 6,
       "story": "Zwei Häftlinge planen gemeinsam den Ausbruch – ein Abenteuer, das nur zu zweit gespielt werden kann.",
-      "pruefen": [],
+      "pruefen": [
+        "RAWG: unsichere Zuordnung (a-way-out-2018) – ähnlicher Kandidat „Way Out (VR)“ (2018)"
+      ],
       "rawgId": 50778,
       "rawgSlug": "a-way-out-2018",
       "cover": "https://media.rawg.io/media/games/473/473bd9a5e9522629d6cb28b701fb836a.jpg"
@@ -2529,13 +2535,11 @@
       "story": "Kris und Susie stürzen in eine geheimnisvolle Dunkle Welt und erfahren von einer Prophezeiung über das Gleichgewicht von Licht und Dunkelheit.",
       "pruefen": [
         "Jahr: Kapitel 1 2018, Vollversion (Kap. 1–4) 2025; PS5/Switch 2 – prüfen",
-        "RAWG: unsichere Zuordnung (deltarune-3) – Jahr ? statt 2018",
-        "RAWG: kein Erscheinungsdatum hinterlegt",
-        "RAWG: Plattform nicht bei RAWG gelistet: Nintendo Switch, PS4, PS5"
+        "RAWG: unsichere Zuordnung (deltarune) – ähnlicher Kandidat „DELTARUNE“ (?)"
       ],
-      "rawgId": 1004430,
-      "rawgSlug": "deltarune-3",
-      "cover": "https://media.rawg.io/media/screenshots/34c/34c23a6a12c492d1120e7133b7e59d3b.jpg"
+      "rawgId": 667350,
+      "rawgSlug": "deltarune",
+      "cover": "https://media.rawg.io/media/games/7a9/7a907fb5e158c8dc34e783d9c22674c3.jpg"
     },
     {
       "id": "a-space-for-the-unbound",
@@ -3735,7 +3739,9 @@
       "genre": "Action-Adventure",
       "hours": 30,
       "story": "Ex-Anwalt Takayuki Yagami ermittelt als Privatdetektiv in Kamurocho gegen einen Serienmörder.",
-      "pruefen": [],
+      "pruefen": [
+        "RAWG: unsichere Zuordnung (judgment-2) – ähnlicher Kandidat „Judgment (2019)“ (2019)"
+      ],
       "rawgId": 630676,
       "rawgSlug": "judgment-2",
       "cover": "https://media.rawg.io/media/games/338/33848ebb15683ea022c08f39f01b810f.jpg"

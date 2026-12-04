@@ -188,7 +188,7 @@ body.no-select { user-select: none; -webkit-user-select: none; }
 .empty { text-align: center; color: var(--muted); padding: 30px 10px; }
 
 /* Entfernt */
-.removed { margin: 16px 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.removed { margin: 12px 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
 .removed summary { padding: 12px; cursor: pointer; font-weight: 600; }
 .removed-list { list-style: none; margin: 0; padding: 0 8px 8px; }
 .removed-list li {
@@ -220,3 +220,7 @@ body.no-select { user-select: none; -webkit-user-select: none; }
   .controls { flex-wrap: nowrap; }
   .sel-status { flex: 0 1 190px; }
 }
+
+.done summary { color: var(--s-gespielt); }
+.done-ctl { display: flex; gap: 6px; align-items: center; }
+.done-ctl select { padding: 5px 4px; font-size: .8rem; }

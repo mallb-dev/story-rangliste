@@ -1,6 +1,8 @@
 # Story-Rangliste – die besten Videospielgeschichten 2011–2026
 
 Statische Web-App (ohne Backend), gehostet auf GitHub Pages.
+
+Titel mit Status „Bereits gespielt“ oder „Video geschaut“ **und** Wertung verlassen die Rangliste automatisch und landen im Bereich „Erledigt“. Dort lässt sich die Wertung ändern; „Zurück“ holt den Titel ans Listenende (Wertung wird gelöscht).
 Live: https://mallb-dev.github.io/story-rangliste/ (nach Einrichtung, siehe unten)
 
 | Datei | Zweck |

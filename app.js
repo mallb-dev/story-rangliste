@@ -24,12 +24,13 @@
     fStatus: $('#f-status'), fRating: $('#f-rating'), fPlatform: $('#f-platform'),
     filterInfo: $('#filter-info'), more: $('#btn-more'), poolInfo: $('#pool-info'),
     removed: $('#removed'), removedList: $('#removed-list'), removedCount: $('#removed-count'),
+    doneList: $('#done-list'), doneCount: $('#done-count'),
     toast: $('#toast'), file: $('#file-import'), menu: $('#menu'),
   };
 
   let DATA = null;          // games.json
   let BY_ID = new Map();
-  let state = null;         // { v, order:[], removed:[], meta:{id:{status,rating}} }
+  let state = null;         // { v, order:[], done:[], removed:[], meta:{id:{status,rating}} }
   const open = new Set();   // aufgeklappte Einträge (nur Sitzung)
   const filter = { q: '', status: '', rating: '', platform: '' };
 
@@ -68,13 +69,14 @@
 
   /* ---------- Zustand ---------- */
   function initialState() {
-    return { v: 1, order: DATA.games.filter((g) => g.liste === 'start').map((g) => g.id), removed: [], meta: {} };
+    return { v: 1, order: DATA.games.filter((g) => g.liste === 'start').map((g) => g.id), done: [], removed: [], meta: {} };
   }
   function sanitize(s) {
     const seen = new Set();
     const keep = (id) => BY_ID.has(id) && !seen.has(id) && seen.add(id);
-    const out = { v: 1, order: [], removed: [], meta: {} };
+    const out = { v: 1, order: [], done: [], removed: [], meta: {} };
     out.order = (Array.isArray(s.order) ? s.order : []).filter(keep);
+    out.done = (Array.isArray(s.done) ? s.done : []).filter(keep);
     out.removed = (Array.isArray(s.removed) ? s.removed : []).filter(keep);
     const okStatus = new Set(STATUS.map(([k]) => k));
     const okRating = new Set(RATINGS.map(([k]) => k));
@@ -86,6 +88,11 @@
     }
     for (const id of out.order) if (out.meta[id] && out.meta[id].status === 'kein_interesse') delete out.meta[id];
     for (const id of out.removed) out.meta[id] = { status: 'kein_interesse', rating: null };
+    // Gespielt/geschaut + Wertung = erledigt (auch für ältere Spielstände und Importe)
+    out.done = out.done.filter((id) => isDone(out.meta[id]));
+    const moved = out.order.filter((id) => isDone(out.meta[id]));
+    out.order = out.order.filter((id) => !isDone(out.meta[id]));
+    out.done.unshift(...moved);
     return out;
   }
   function load() {
@@ -99,6 +106,7 @@
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
     catch (e) { toast('Speichern fehlgeschlagen (Speicher voll oder privat-Modus?)'); }
   }
+  function isDone(m) { return !!(m && RATEABLE.has(m.status) && m.rating); }
   function setMeta(id, patch) {
     const m = { ...meta(id), ...patch };
     if (!RATEABLE.has(m.status)) m.rating = null;
@@ -124,6 +132,23 @@
     save(); render();
     toast(`„${BY_ID.get(id).title}“ → Kein Interesse / Entfernt`);
   }
+  function completeItem(id) {
+    const i = state.order.indexOf(id);
+    if (i < 0) return;
+    state.order.splice(i, 1);
+    if (!state.done.includes(id)) state.done.unshift(id);
+    open.delete(id);
+    save(); render();
+    const m = meta(id);
+    toast(`„${BY_ID.get(id).title}“ → Erledigt (${statusLabel(m.status)}, ${RATINGS.find(([k]) => k === m.rating)[1]})`);
+  }
+  function reopenItem(id) {
+    state.done = state.done.filter((x) => x !== id);
+    if (!state.order.includes(id)) state.order.push(id);
+    setMeta(id, { rating: null }); // Status bleibt, Wertung wird gelöscht
+    save(); render();
+    toast(`„${BY_ID.get(id).title}“ zurück in der Liste (Platz ${state.order.length})`);
+  }
   function restoreItem(id) {
     state.removed = state.removed.filter((x) => x !== id);
     if (!state.order.includes(id)) state.order.push(id);
@@ -132,7 +157,7 @@
     toast(`„${BY_ID.get(id).title}“ wiederhergestellt (Platz ${state.order.length})`);
   }
   function poolCandidates() {
-    const used = new Set([...state.order, ...state.removed]);
+    const used = new Set([...state.order, ...state.done, ...state.removed]);
     const reserve = DATA.games.filter((g) => g.liste === 'reserve' && !used.has(g.id));
     const leftoverStart = DATA.games.filter((g) => g.liste === 'start' && !used.has(g.id));
     return [...reserve, ...leftoverStart];
@@ -149,7 +174,7 @@
     if (li && li.dataset.id) li.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
   function resetAll() {
-    if (!confirm('Wirklich auf das Original zurücksetzen?\n\nReihenfolge, Status, Wertungen und entfernte Titel gehen verloren. (Tipp: vorher exportieren.)')) return;
+    if (!confirm('Wirklich auf das Original zurücksetzen?\n\nReihenfolge, Status, Wertungen, erledigte und entfernte Titel gehen verloren. (Tipp: vorher exportieren.)')) return;
     state = initialState(); open.clear(); save(); render();
     toast('Liste auf Original zurückgesetzt.');
   }
@@ -168,7 +193,7 @@
       const s = obj && obj.state ? obj.state : obj;
       if (!s || !Array.isArray(s.order)) throw new Error('Kein gültiges Story-Rangliste-Backup.');
       const clean = sanitize(s);
-      if (!confirm(`Import überschreibt die aktuelle Liste.\n\n${clean.order.length} Titel in der Liste, ${clean.removed.length} entfernt. Fortfahren?`)) return;
+      if (!confirm(`Import überschreibt die aktuelle Liste.\n\n${clean.order.length} Titel in der Liste, ${clean.done.length} erledigt, ${clean.removed.length} entfernt. Fortfahren?`)) return;
       state = clean; open.clear(); save(); render();
       toast('Import erfolgreich.');
     } catch (e) {
@@ -239,10 +264,10 @@
 
     // Fortschritt
     const c = { gespielt: 0, video_geschaut: 0, nachholen: 0, video_geplant: 0, offen: 0 };
-    for (const id of state.order) { const s = meta(id).status; if (s in c) c[s]++; }
+    for (const id of [...state.order, ...state.done]) { const s = meta(id).status; if (s in c) c[s]++; }
     els.progress.innerHTML =
       `<b>${c.gespielt}</b> gespielt · <b>${c.video_geschaut}</b> Video geschaut · <b>${c.nachholen}</b> nachholen · ` +
-      `<b>${c.video_geplant}</b> Video geplant · <b>${c.offen}</b> offen <span class="muted">(${total} Titel)</span>`;
+      `<b>${c.video_geplant}</b> Video geplant · <b>${c.offen}</b> offen <span class="muted">(${total} in der Liste, ${state.done.length} erledigt)</span>`;
 
     els.filterInfo.hidden = !filterActive();
     if (filterActive()) els.filterInfo.textContent = `${rows.length} von ${total} Titeln angezeigt – Nummern zeigen den Gesamtrang.`;
@@ -250,6 +275,16 @@
     const pool = poolCandidates().length;
     els.more.disabled = false;
     els.poolInfo.textContent = pool ? `${pool} Titel im Reserve-Pool` : 'Reserve-Pool ist leer';
+
+    // Erledigt
+    els.doneCount.textContent = `(${state.done.length})`;
+    els.doneList.innerHTML = state.done.length ? state.done.map((id) => {
+      const g = BY_ID.get(id), m = meta(id);
+      const opts = RATINGS.map(([k, l]) => `<option value="${k}"${k === m.rating ? ' selected' : ''}>${l}</option>`).join('');
+      return `<li data-id="${esc(id)}">${coverHtml(g)}<div><div class="title">${esc(g.title)}</div><div class="meta">${esc(statusLabel(m.status))} · ${g.year}</div></div>
+        <div class="done-ctl"><select class="sel-rating ${m.rating}" data-act="done-rating" aria-label="Wertung">${opts}</select>
+        <button type="button" data-act="reopen" title="Zurück in die Rangliste (Wertung wird gelöscht)">Zurück</button></div></li>`;
+    }).join('') : '<li class="muted" style="display:block">Noch nichts erledigt. Titel mit Status „gespielt“ bzw. „Video geschaut“ und Wertung landen hier.</li>';
 
     // Entfernt
     els.removedCount.textContent = `(${state.removed.length})`;
@@ -309,7 +344,7 @@
         }
       } else if (t.dataset.act === 'rating') {
         setMeta(id, { rating: t.value || null });
-        save(); render();
+        if (isDone(meta(id))) completeItem(id); else { save(); render(); }
       }
     });
     els.list.addEventListener('keydown', (e) => {
@@ -331,6 +366,16 @@
     });
     els.list.addEventListener('focusin', (e) => { if (e.target.dataset.act === 'pos') e.target.select(); });
 
+    els.doneList.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-act="reopen"]');
+      if (b) reopenItem(b.closest('li').dataset.id);
+    });
+    els.doneList.addEventListener('change', (e) => {
+      const t = e.target;
+      if (t.dataset.act !== 'done-rating') return;
+      setMeta(t.closest('li').dataset.id, { rating: t.value });
+      save(); render();
+    });
     els.removedList.addEventListener('click', (e) => {
       const b = e.target.closest('[data-act="restore"]');
       if (b) restoreItem(b.closest('li').dataset.id);

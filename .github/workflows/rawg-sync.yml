@@ -1,0 +1,55 @@
+name: RAWG-Abgleich (Covers & Prüfliste)
+
+on:
+  workflow_dispatch:
+    inputs:
+      nur_neue:
+        description: 'Nur Titel ohne RAWG-ID abgleichen (z. B. nach Pool-Erweiterung)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: rawg-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: RAWG-Abgleich ausführen
+        env:
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+          NUR_NEUE: ${{ inputs.nur_neue }}
+        run: node tools/rawg-sync.mjs
+
+      - name: Änderungen committen
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add games.json pruefliste.md
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "RAWG-Abgleich: Covers und Prüfliste aktualisiert"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Pushes mit GITHUB_TOKEN lösen keine Workflows aus -> Deployment explizit starten
+      - name: Deployment starten
+        if: steps.commit.outputs.changed == 'true' && github.ref_name == github.event.repository.default_branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${{ github.ref_name }}"

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1115">
+  <title>Story-Rangliste – die besten Videospielgeschichten 2011–2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Story-Rangliste</h1>
+    <p class="sub">Die besten Videospielgeschichten 2011–2026</p>
+    <p id="progress" class="progress" aria-live="polite"></p>
+  </header>
+
+  <div class="toolbar" id="toolbar">
+    <div class="row-search">
+      <input id="search" type="search" placeholder="Titel suchen …" autocomplete="off" aria-label="Titel suchen">
+      <details class="menu" id="menu">
+        <summary aria-label="Menü">⋯</summary>
+        <div class="menu-pop">
+          <button type="button" id="btn-export">Liste exportieren (JSON)</button>
+          <button type="button" id="btn-import">Liste importieren (JSON)</button>
+          <button type="button" id="btn-reset" class="danger">Auf Original zurücksetzen</button>
+        </div>
+      </details>
+    </div>
+    <div class="row-filter">
+      <select id="f-status" aria-label="Filter Status"></select>
+      <select id="f-rating" aria-label="Filter Wertung"></select>
+      <select id="f-platform" aria-label="Filter Plattform"></select>
+    </div>
+    <p id="filter-info" class="filter-info" hidden></p>
+  </div>
+
+  <main>
+    <ol id="list" class="list" aria-label="Rangliste"></ol>
+    <div class="actions">
+      <button type="button" id="btn-more" class="primary">+10 Titel</button>
+      <span id="pool-info" class="muted"></span>
+    </div>
+
+    <details id="removed" class="removed">
+      <summary>Kein Interesse / Entfernt <span id="removed-count"></span></summary>
+      <ul id="removed-list" class="removed-list"></ul>
+    </details>
+  </main>
+
+  <footer class="foot">
+    <p>Spieldaten-Abgleich und Cover: <a href="https://rawg.io" target="_blank" rel="noopener">RAWG</a> (rawg.io)</p>
+    <p class="muted">Video-Links öffnen eine YouTube-Suche. Deine Liste wird nur lokal in diesem Browser gespeichert – für andere Geräte Export/Import nutzen.</p>
+  </footer>
+
+  <input type="file" id="file-import" accept="application/json,.json" hidden>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

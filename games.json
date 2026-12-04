@@ -1,0 +1,3906 @@
+{
+  "version": 1,
+  "beschreibung": "Story-Rangliste 2011–2026. Reihenfolge der Einträge mit liste=\"start\" = Startrangliste, liste=\"reserve\" = Reserve-Pool für „+10 Titel“ (in dieser Reihenfolge).",
+  "plattformen": [
+    "PC",
+    "Xbox Series X|S",
+    "Xbox One",
+    "PS4",
+    "PS5",
+    "Nintendo Switch",
+    "Nintendo Switch 2",
+    "Meta Quest 3"
+  ],
+  "games": [
+    {
+      "id": "the-last-of-us-part-i",
+      "liste": "start",
+      "title": "The Last of Us Part I",
+      "year": 2022,
+      "platforms": [
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 15,
+      "story": "Im von einer Pilzseuche verwüsteten Amerika soll der Schmuggler Joel die 14-jährige Ellie quer durchs Land bringen. Aus dem Auftrag wird eine der bewegendsten Beziehungen der Spielegeschichte.",
+      "typ": "remake",
+      "hinweis": "Remake des PS3-Originals von 2013.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "red-dead-redemption-2",
+      "liste": "start",
+      "title": "Red Dead Redemption 2",
+      "year": 2018,
+      "platforms": [
+        "PS4",
+        "Xbox One",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 50,
+      "story": "1899: Arthur Morgan, Revolverheld der Van-der-Linde-Bande, erlebt auf der Flucht vor dem Gesetz, wie der Wilde Westen – und seine Bande – langsam zerfällt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-witcher-3",
+      "liste": "start",
+      "title": "The Witcher 3: Wild Hunt",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 50,
+      "story": "Hexer Geralt sucht in einem vom Krieg zerrissenen Land seine Ziehtochter Ciri, die von der geisterhaften Wilden Jagd verfolgt wird.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "disco-elysium",
+      "liste": "start",
+      "title": "Disco Elysium",
+      "year": 2019,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 25,
+      "story": "Ein Polizist erwacht mit totalem Gedächtnisverlust in einer heruntergekommenen Hafenstadt. Er soll einen Mordfall lösen – und herausfinden, wer er selbst eigentlich ist.",
+      "hinweis": "Konsolenfassungen ab 2021 als „The Final Cut“.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-last-of-us-part-ii",
+      "liste": "start",
+      "title": "The Last of Us Part II",
+      "year": 2020,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 24,
+      "story": "Jahre nach dem ersten Teil hat sich Ellie in Wyoming ein neues Leben aufgebaut – bis ein Gewaltakt sie auf einen erbitterten Rachefeldzug nach Seattle treibt.",
+      "hinweis": "PS5/PC als „Remastered“ (2024/2025).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "baldurs-gate-3",
+      "liste": "start",
+      "title": "Baldur's Gate 3",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 75,
+      "story": "Ein Gedankenschinder-Parasit nistet sich in deinem Kopf ein. Mit eigenwilligen Gefährten suchst du nach Heilung und stolperst in eine Verschwörung, die die ganze Schwertküste bedroht.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "mass-effect-legendary-edition",
+      "liste": "start",
+      "title": "Mass Effect Legendary Edition",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 100,
+      "story": "Commander Shepard stellt sich mit der Crew der Normandy einer uralten Bedrohung, die alles Leben in der Galaxis auszulöschen droht – die komplette Trilogie in überarbeiteter Fassung.",
+      "typ": "remaster",
+      "hinweis": "Remaster der Trilogie (Originale 2007–2012). Spielzeit = alle drei Teile.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "god-of-war-2018",
+      "liste": "start",
+      "title": "God of War",
+      "year": 2018,
+      "platforms": [
+        "PS4",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 21,
+      "story": "Kratos lebt zurückgezogen in der nordischen Mythenwelt und bricht mit seinem Sohn Atreus auf, um den letzten Wunsch der verstorbenen Mutter zu erfüllen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "clair-obscur-expedition-33",
+      "liste": "start",
+      "title": "Clair Obscur: Expedition 33",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 30,
+      "story": "Jedes Jahr malt die Malerin eine Zahl auf ihren Monolithen, und alle Menschen dieses Alters lösen sich in Rauch auf. Expedition 33 zieht los, um den Kreislauf zu durchbrechen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "outer-wilds",
+      "liste": "start",
+      "title": "Outer Wilds",
+      "year": 2019,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "PS4",
+        "Nintendo Switch",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Erkundungs-Adventure",
+      "hours": 17,
+      "story": "Als neuester Rekrut eines kleinen Raumfahrtprogramms erkundest du ein Sonnensystem, das in einer rätselhaften Zeitschleife gefangen ist.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "what-remains-of-edith-finch",
+      "liste": "start",
+      "title": "What Remains of Edith Finch",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 2.5,
+      "story": "Edith kehrt in das verlassene Haus ihrer Familie zurück und erlebt in kurzen Episoden die Geschichten ihrer Verwandten, die alle auf seltsame Weise ums Leben kamen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "nier-automata",
+      "liste": "start",
+      "title": "NieR: Automata",
+      "year": 2017,
+      "platforms": [
+        "PS4",
+        "PC",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 20,
+      "story": "Die Androiden 2B und 9S kämpfen auf einer verlassenen Erde gegen Maschinenwesen – und stossen dabei auf Fragen nach Menschlichkeit, Sinn und Bewusstsein.",
+      "hinweis": "Volle Geschichte erst nach mehreren Durchgängen (Routen A–E).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "persona-5-royal",
+      "liste": "start",
+      "title": "Persona 5 Royal",
+      "year": 2016,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 100,
+      "story": "Ein Schüler auf Bewährung gründet in Tokio die Phantomdiebe, die in einer surrealen Parallelwelt die verdorbenen Herzen korrupter Erwachsener stehlen.",
+      "hinweis": "Jahr = Persona 5 (2016, Japan). Royal-Fassung 2019 (JP) / 2020 (West).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "final-fantasy-vii-rebirth",
+      "liste": "start",
+      "title": "Final Fantasy VII Rebirth",
+      "year": 2024,
+      "platforms": [
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 45,
+      "story": "Cloud und seine Gefährten verlassen Midgar und folgen der Spur des legendären Söldners Sephiroth quer durch eine weite Welt – Teil 2 der Remake-Trilogie.",
+      "typ": "remake",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "kentucky-route-zero",
+      "liste": "start",
+      "title": "Kentucky Route Zero",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 10,
+      "story": "Der Lieferfahrer Conway sucht eine Adresse an einer geheimnisvollen Strasse, die unter Kentucky verläuft – ein melancholisches, magisch-realistisches Roadmovie in fünf Akten.",
+      "hinweis": "Akt I 2013, letzter Akt 2020 (TV Edition auf Konsolen).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "13-sentinels-aegis-rim",
+      "liste": "start",
+      "title": "13 Sentinels: Aegis Rim",
+      "year": 2019,
+      "platforms": [
+        "PS4",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure / Strategie",
+      "hours": 30,
+      "story": "Dreizehn Jugendliche aus verschiedenen Zeitebenen werden zu Piloten riesiger Mechs. Ihre verwobenen Geschichten fügen sich zu einem gewaltigen Science-Fiction-Puzzle.",
+      "hinweis": "Japan 2019, Westen 2020; Switch 2022.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "final-fantasy-vii-remake",
+      "liste": "start",
+      "title": "Final Fantasy VII Remake",
+      "year": 2020,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC",
+        "Nintendo Switch 2",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 33,
+      "story": "In der Megastadt Midgar schliesst sich der Ex-Elitesoldat Cloud der Widerstandsgruppe AVALANCHE an, die gegen den mächtigen Energiekonzern Shinra kämpft.",
+      "typ": "remake",
+      "pruefen": [
+        "Plattformen Switch 2 und Xbox Series X|S (Intergrade, angekündigt für Januar 2026) – Erscheinen prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "life-is-strange",
+      "liste": "start",
+      "title": "Life is Strange",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 15,
+      "story": "Die Fotografiestudentin Max entdeckt, dass sie die Zeit zurückdrehen kann – und will damit das Verschwinden einer Schülerin in ihrer Heimatstadt Arcadia Bay aufklären.",
+      "hinweis": "Switch-Fassung als Remastered Collection (2022).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "cyberpunk-2077",
+      "liste": "start",
+      "title": "Cyberpunk 2077",
+      "year": 2020,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "PS5",
+        "Xbox Series X|S",
+        "Nintendo Switch 2"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 25,
+      "story": "In Night City jagt der Söldner V einem Implantat hinterher, das Unsterblichkeit verspricht – und muss sich plötzlich den Kopf mit einem legendären Rockerboy teilen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "firewatch",
+      "liste": "start",
+      "title": "Firewatch",
+      "year": 2016,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 4,
+      "story": "Henry flieht vor seinem Leben in einen Sommerjob als Feuerwächter in den Wäldern Wyomings. Sein einziger Kontakt ist die Stimme seiner Vorgesetzten Delilah am Funkgerät.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "to-the-moon",
+      "liste": "start",
+      "title": "To the Moon",
+      "year": 2011,
+      "platforms": [
+        "PC",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 4,
+      "story": "Zwei Ärzte reisen durch die Erinnerungen eines Sterbenden, um ihm seinen letzten Wunsch zu erfüllen: einmal zum Mond zu fliegen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "god-of-war-ragnarok",
+      "liste": "start",
+      "title": "God of War Ragnarök",
+      "year": 2022,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 25,
+      "story": "Der Fimbulwinter hat Midgard erfasst. Kratos und Atreus müssen entscheiden, ob sie das prophezeite Ende der Welt verhindern oder ihm entgegentreten.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "ghost-of-tsushima",
+      "liste": "start",
+      "title": "Ghost of Tsushima",
+      "year": 2020,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 25,
+      "story": "1274 fallen die Mongolen auf der Insel Tsushima ein. Der Samurai Jin Sakai muss den Ehrenkodex seiner Erziehung hinterfragen, um seine Heimat zu retten.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "death-stranding",
+      "liste": "start",
+      "title": "Death Stranding",
+      "year": 2019,
+      "platforms": [
+        "PS4",
+        "PC",
+        "PS5"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 40,
+      "story": "Nach einer Katastrophe trennen Wesen aus dem Jenseits die Überlebenden Amerikas voneinander. Kurier Sam Bridges soll die zersplitterten Städte wieder verbinden.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "undertale",
+      "liste": "start",
+      "title": "Undertale",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch",
+        "Xbox One"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 6,
+      "story": "Ein Kind fällt in eine unterirdische Welt voller Monster – und kann jedem Kampf mit Freundlichkeit statt Gewalt begegnen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "pentiment",
+      "liste": "start",
+      "title": "Pentiment",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "Xbox Series X|S",
+        "PS4",
+        "PS5",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 18,
+      "story": "In einem bayerischen Alpendorf des 16. Jahrhunderts gerät der junge Buchmaler Andreas in einen Mordfall, der die Gemeinschaft über Jahre hinweg prägt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "yakuza-0",
+      "liste": "start",
+      "title": "Yakuza 0",
+      "year": 2015,
+      "platforms": [
+        "PS4",
+        "PC",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 30,
+      "story": "Tokio und Osaka, 1988: Kazuma Kiryu und Goro Majima geraten zur Blütezeit der japanischen Bubble Economy in einen gnadenlosen Machtkampf um ein unscheinbares Grundstück.",
+      "hinweis": "Japan 2015, Westen 2017.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "night-in-the-woods",
+      "liste": "start",
+      "title": "Night in the Woods",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 10,
+      "story": "Studienabbrecherin Mae kehrt in ihre verfallende Heimatstadt zurück. Zwischen alten Freunden und Zukunftsängsten stösst sie auf etwas Unheimliches im Wald.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "spiritfarer",
+      "liste": "start",
+      "title": "Spiritfarer",
+      "year": 2020,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Management-Adventure",
+      "hours": 25,
+      "story": "Als Fährfrau der Seelen baust du ein Schiff aus, kümmerst dich um verstorbene Passagiere und begleitest sie auf ihre letzte Reise.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-walking-dead-telltale",
+      "liste": "start",
+      "title": "The Walking Dead (Telltale, Staffel 1)",
+      "year": 2012,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 12,
+      "story": "Inmitten der Zombie-Apokalypse nimmt der verurteilte Lee das Waisenmädchen Clementine unter seine Fittiche. Jede Entscheidung prägt ihre Beziehung.",
+      "hinweis": "Survival-Setting, Schwerpunkt klar auf Charakteren und Entscheidungen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "return-of-the-obra-dinn",
+      "liste": "start",
+      "title": "Return of the Obra Dinn",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Puzzle-Adventure",
+      "hours": 8,
+      "story": "1807 treibt das verschollene Handelsschiff Obra Dinn ohne Besatzung in den Hafen. Als Versicherungsermittler rekonstruierst du das Schicksal jedes einzelnen Seemanns.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "spec-ops-the-line",
+      "liste": "start",
+      "title": "Spec Ops: The Line",
+      "year": 2012,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Shooter",
+      "hours": 6,
+      "story": "Captain Walker und sein Delta-Team suchen im von Sandstürmen verschütteten Dubai nach Überlebenden – eine Mission, die immer tiefer in moralische Abgründe führt.",
+      "hinweis": "Seit 2024 nicht mehr digital käuflich.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "bioshock-infinite",
+      "liste": "start",
+      "title": "BioShock Infinite",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Shooter",
+      "hours": 12,
+      "story": "1912: Privatdetektiv Booker DeWitt soll aus der fliegenden Stadt Columbia eine junge Frau namens Elizabeth befreien, um seine Schulden zu tilgen.",
+      "hinweis": "PS4/Xbox One/Switch über „The Collection“.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "kingdom-come-deliverance-ii",
+      "liste": "start",
+      "title": "Kingdom Come: Deliverance II",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 50,
+      "story": "Böhmen 1403: Der Schmiedesohn Heinrich gerät zwischen die Fronten eines Thronstreits und muss sich in einer lebendigen, realistischen Mittelalterwelt behaupten.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "metaphor-refantazio",
+      "liste": "start",
+      "title": "Metaphor: ReFantazio",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 70,
+      "story": "Nach der Ermordung des Königs entbrennt ein Wettstreit um den Thron. Ein junger Mann aus einem verachteten Volk tritt an, um das Reich und einen verfluchten Prinzen zu retten.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "divinity-original-sin-2",
+      "liste": "start",
+      "title": "Divinity: Original Sin 2",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 60,
+      "story": "Als verfolgter Quellmagier entkommst du einer Gefangeneninsel und gerätst in einen Wettlauf um die Göttlichkeit, während Wesen aus der Leere die Welt bedrohen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "uncharted-4",
+      "liste": "start",
+      "title": "Uncharted 4: A Thief's End",
+      "year": 2016,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 15,
+      "story": "Schatzjäger Nathan Drake hat sich zur Ruhe gesetzt – bis sein totgeglaubter Bruder auftaucht und ihn zurück auf die Jagd nach einem Piratenschatz holt.",
+      "hinweis": "PS5/PC als „Legacy of Thieves Collection“.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "horizon-zero-dawn",
+      "liste": "start",
+      "title": "Horizon Zero Dawn",
+      "year": 2017,
+      "platforms": [
+        "PS4",
+        "PC",
+        "PS5"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 22,
+      "story": "In einer fernen Zukunft, in der Maschinenwesen die Natur beherrschen, sucht die Ausgestossene Aloy nach ihrer Herkunft und dem Grund für den Untergang der alten Welt.",
+      "hinweis": "PS5 als „Remastered“ (2024).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "wolfenstein-the-new-order",
+      "liste": "start",
+      "title": "Wolfenstein: The New Order",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Shooter",
+      "hours": 12,
+      "story": "In einer alternativen Geschichte haben die Nazis den Zweiten Weltkrieg gewonnen. B.J. Blazkowicz erwacht 1960 aus dem Koma und schliesst sich dem Widerstand an.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "detroit-become-human",
+      "liste": "start",
+      "title": "Detroit: Become Human",
+      "year": 2018,
+      "platforms": [
+        "PS4",
+        "PC"
+      ],
+      "genre": "Adventure",
+      "hours": 12,
+      "story": "Detroit 2038: Drei Androiden entwickeln ein eigenes Bewusstsein – deine Entscheidungen bestimmen ihr Schicksal und das der Stadt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "tales-from-the-borderlands",
+      "liste": "start",
+      "title": "Tales from the Borderlands",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 10,
+      "story": "Konzernangestellter Rhys und Trickbetrügerin Fiona erzählen sich gegenseitig – und widersprüchlich –, wie ein missglückter Deal sie auf eine wilde Schatzjagd führte.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "hades",
+      "liste": "start",
+      "title": "Hades",
+      "year": 2020,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Roguelike",
+      "hours": 22,
+      "story": "Zagreus, Sohn des Hades, versucht immer wieder aus der Unterwelt zu fliehen – und lernt bei jedem Versuch mehr über seine Familie und die Götter des Olymp.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "celeste",
+      "liste": "start",
+      "title": "Celeste",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Plattformer",
+      "hours": 8,
+      "story": "Die junge Madeline will den Berg Celeste besteigen und muss sich dabei ihren Ängsten und einer dunklen Seite ihrer selbst stellen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "xenoblade-chronicles-3",
+      "liste": "start",
+      "title": "Xenoblade Chronicles 3",
+      "year": 2022,
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 60,
+      "story": "In der Welt Aionios führen zwei Nationen einen endlosen Krieg, in dem Soldaten nur zehn Jahre leben. Sechs Gegner finden zusammen und stellen dieses System infrage.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "valiant-hearts",
+      "liste": "start",
+      "title": "Valiant Hearts: The Great War",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 6,
+      "story": "Vier Menschen und ein Hund kämpfen sich durch die Schützengräben des Ersten Weltkriegs – eine Geschichte über Freundschaft, Liebe und Verlust.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "journey",
+      "liste": "start",
+      "title": "Journey",
+      "year": 2012,
+      "platforms": [
+        "PS4",
+        "PC"
+      ],
+      "genre": "Adventure",
+      "hours": 2,
+      "story": "Eine verhüllte Gestalt wandert durch eine endlose Wüste auf einen fernen, leuchtenden Berg zu – eine Geschichte ganz ohne Worte.",
+      "hinweis": "Original 2012 auf PS3; PS4 2015, PC 2019.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "portal-2",
+      "liste": "start",
+      "title": "Portal 2",
+      "year": 2011,
+      "platforms": [
+        "PC",
+        "Nintendo Switch"
+      ],
+      "genre": "Puzzle",
+      "hours": 9,
+      "story": "Chell erwacht in der verfallenen Aperture-Science-Anlage und muss sich gegen die rachsüchtige KI GLaDOS behaupten – mit Hilfe des geschwätzigen Roboters Wheatley.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "yakuza-like-a-dragon",
+      "liste": "start",
+      "title": "Yakuza: Like a Dragon",
+      "year": 2020,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 45,
+      "story": "Nach 18 Jahren Gefängnis für ein Verbrechen, das er nicht begangen hat, steht Ichiban Kasuga vor dem Nichts – und kämpft sich mit einer Truppe Aussenseiter zurück.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "like-a-dragon-infinite-wealth",
+      "liste": "start",
+      "title": "Like a Dragon: Infinite Wealth",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 50,
+      "story": "Ichiban Kasuga reist nach Hawaii, um seine Mutter zu finden, und kreuzt dort die Wege mit der Yakuza-Legende Kazuma Kiryu.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "persona-3-reload",
+      "liste": "start",
+      "title": "Persona 3 Reload",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch 2"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 60,
+      "story": "Ein Schüler entdeckt die verborgene „Dunkle Stunde“ zwischen zwei Tagen und kämpft mit Mitschülern gegen Schatten, die sich von Menschen nähren.",
+      "typ": "remake",
+      "hinweis": "Remake von Persona 3 (2006).",
+      "pruefen": [
+        "Plattform Switch 2 (angekündigt für 2025) – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "fire-emblem-three-houses",
+      "liste": "start",
+      "title": "Fire Emblem: Three Houses",
+      "year": 2019,
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "genre": "Taktik-Rollenspiel",
+      "hours": 45,
+      "story": "Als Lehrer an einer Offiziersakademie übernimmst du eines von drei Häusern, deren Schüler aus rivalisierenden Nationen stammen – und prägst ihr Schicksal.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "guardians-of-the-galaxy",
+      "liste": "start",
+      "title": "Marvel's Guardians of the Galaxy",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 16,
+      "story": "Star-Lord und seine chaotische Truppe lösen mit einem missglückten Plan eine galaxisweite Krise aus – voller Wortgefechte, Familiengeschichten und 80er-Rock.",
+      "hinweis": "Switch nur als Cloud-Version (nicht gelistet).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "a-plague-tale-innocence",
+      "liste": "start",
+      "title": "A Plague Tale: Innocence",
+      "year": 2019,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 12,
+      "story": "Frankreich 1348: Die junge Adlige Amicia flieht mit ihrem kranken kleinen Bruder Hugo vor der Inquisition durch ein von Pest und Ratten heimgesuchtes Land.",
+      "hinweis": "Düstere Szenen, Schwerpunkt auf der Geschwisterbeziehung.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "a-plague-tale-requiem",
+      "liste": "start",
+      "title": "A Plague Tale: Requiem",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 18,
+      "story": "Amicia und Hugo reisen in den Süden, um für Hugos rätselhaften Fluch eine Heilung zu finden – geleitet von einer Insel, die er in seinen Träumen sieht.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "life-is-strange-2",
+      "liste": "start",
+      "title": "Life is Strange 2",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 15,
+      "story": "Nach einem tragischen Zwischenfall fliehen die Brüder Sean und Daniel quer durch die USA Richtung Mexiko – und Daniel entwickelt eine gefährliche Fähigkeit.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-wolf-among-us",
+      "liste": "start",
+      "title": "The Wolf Among Us",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Adventure",
+      "hours": 9,
+      "story": "Im New York der 1980er leben Märchenfiguren versteckt unter den Menschen. Sheriff Bigby Wolf ermittelt in einem brutalen Mordfall.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "final-fantasy-xvi",
+      "liste": "start",
+      "title": "Final Fantasy XVI",
+      "year": 2023,
+      "platforms": [
+        "PS5",
+        "PC",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 35,
+      "story": "In Valisthea entscheiden mächtige Esper über Kriege. Clive Rosfield schwört Rache für eine Tragödie, die seine Familie zerstört hat.",
+      "pruefen": [
+        "Plattform Xbox Series X|S (2025) – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "deus-ex-human-revolution",
+      "liste": "start",
+      "title": "Deus Ex: Human Revolution",
+      "year": 2011,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 25,
+      "story": "2027: Nach einem Anschlag auf seinen Arbeitgeber wird Sicherheitschef Adam Jensen mit Implantaten wiederhergestellt und deckt eine Verschwörung um die Zukunft der Menschheit auf.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "brothers-a-tale-of-two-sons",
+      "liste": "start",
+      "title": "Brothers: A Tale of Two Sons",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 3,
+      "story": "Zwei Brüder brechen auf, um ein Heilmittel für ihren kranken Vater zu finden – gesteuert mit je einer Hälfte des Controllers.",
+      "hinweis": "Remake (2024) für PS5/Xbox Series/PC existiert separat.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "death-stranding-2",
+      "liste": "start",
+      "title": "Death Stranding 2: On the Beach",
+      "year": 2025,
+      "platforms": [
+        "PS5"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 40,
+      "story": "Sam Porter Bridges bricht erneut auf, um zersplitterte Gemeinschaften miteinander zu verbinden – diesmal jenseits der Grenzen Amerikas.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "wolfenstein-ii",
+      "liste": "start",
+      "title": "Wolfenstein II: The New Colossus",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Shooter",
+      "hours": 12,
+      "story": "B.J. Blazkowicz trägt den Widerstand gegen das Nazi-Regime nach Amerika – zwischen grotesker Gewalt, bissiger Satire und erstaunlich viel Herz.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "marvels-spider-man",
+      "liste": "start",
+      "title": "Marvel's Spider-Man",
+      "year": 2018,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 17,
+      "story": "Peter Parker jongliert sein Leben als Forschungsassistent, Freund und Spider-Man, während eine neue Bedrohung New York ins Chaos stürzt.",
+      "hinweis": "PS5/PC als „Remastered“.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "star-wars-jedi-fallen-order",
+      "liste": "start",
+      "title": "Star Wars Jedi: Fallen Order",
+      "year": 2019,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 20,
+      "story": "Fünf Jahre nach der Order 66 versteckt sich der junge Padawan Cal Kestis vor dem Imperium – bis er beschliesst, das Erbe der Jedi zu retten.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "it-takes-two",
+      "liste": "start",
+      "title": "It Takes Two",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Koop-Adventure",
+      "hours": 14,
+      "story": "Ein Paar kurz vor der Scheidung wird in zwei Puppen verwandelt und muss gemeinsam den Weg zurück finden – nur zu zweit spielbar.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-stanley-parable",
+      "liste": "start",
+      "title": "The Stanley Parable",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 4,
+      "story": "Büroangestellter Stanley bemerkt eines Tages, dass alle Kollegen verschwunden sind – und ein Erzähler kommentiert jeden seiner Schritte.",
+      "hinweis": "Konsolen als „Ultra Deluxe“ (2022).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "half-life-alyx",
+      "liste": "start",
+      "title": "Half-Life: Alyx",
+      "year": 2020,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "VR-Shooter",
+      "hours": 12,
+      "story": "Zwischen Half-Life und Half-Life 2 stellt sich Alyx Vance in City 17 dem ausserirdischen Combine, um ihren Vater zu retten.",
+      "hinweis": "PC-VR; auf Quest 3 nur per PC-Verbindung. Einzelne Grusel-Passagen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "citizen-sleeper",
+      "liste": "start",
+      "title": "Citizen Sleeper",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch",
+        "PS4",
+        "PS5"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 10,
+      "story": "Als digitales Bewusstsein in einem Körper, der einem Konzern gehört, fliehst du auf eine heruntergekommene Raumstation und kämpfst dort Tag für Tag ums Überleben.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "la-noire",
+      "liste": "start",
+      "title": "L.A. Noire",
+      "year": 2011,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 21,
+      "story": "Los Angeles 1947: Kriegsheimkehrer Cole Phelps steigt bei der Polizei auf und löst Fälle, indem er Verdächtigen ins Gesicht schaut und Lügen entlarvt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "ori-and-the-blind-forest",
+      "liste": "start",
+      "title": "Ori and the Blind Forest",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Plattformer",
+      "hours": 8,
+      "story": "Der kleine Waldgeist Ori muss das sterbende Land Nibel retten – ein Märchen über Verlust, Familie und Hoffnung.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "gone-home",
+      "liste": "start",
+      "title": "Gone Home",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 2,
+      "story": "1995 kehrt Katie von einer Europareise zurück und findet das Haus ihrer Familie verlassen vor. Notizen und Briefe erzählen, was geschehen ist.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-forgotten-city",
+      "liste": "start",
+      "title": "The Forgotten City",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 8,
+      "story": "In einer römischen Stadt unter der Erde gilt eine goldene Regel: Sündigt einer, sterben alle. In einer Zeitschleife gefangen, musst du das Rätsel der Stadt lösen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-great-ace-attorney-chronicles",
+      "liste": "start",
+      "title": "The Great Ace Attorney Chronicles",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch"
+      ],
+      "genre": "Visual Novel",
+      "hours": 60,
+      "story": "Im Japan und London des späten 19. Jahrhunderts verteidigt der Student Ryunosuke Naruhodo Angeklagte vor Gericht – an der Seite des Meisterdetektivs Herlock Sholmes.",
+      "hinweis": "Sammlung zweier 3DS-Spiele, die zuvor nur in Japan erschienen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "ai-the-somnium-files",
+      "liste": "start",
+      "title": "AI: The Somnium Files",
+      "year": 2019,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch",
+        "Xbox One"
+      ],
+      "genre": "Adventure",
+      "hours": 25,
+      "story": "Detektiv Kaname Date untersucht eine Mordserie und taucht dafür in die Träume von Zeugen ein – unterstützt von einer KI in seinem künstlichen Auge.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "final-fantasy-xiv",
+      "liste": "start",
+      "title": "Final Fantasy XIV Online",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "MMORPG",
+      "hours": 350,
+      "story": "Ein Online-Rollenspiel, dessen Hauptgeschichte sich über mehrere Erweiterungen zu einem epischen Drama über Krieg, Verlust und Hoffnung in der Welt Eorzea entwickelt.",
+      "hinweis": "„A Realm Reborn“ (2013). Abo nötig; Spielzeit = Hauptgeschichte inkl. Erweiterungen (grob).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "dragon-quest-xi-s",
+      "liste": "start",
+      "title": "Dragon Quest XI: Echoes of an Elusive Age",
+      "year": 2017,
+      "platforms": [
+        "PS4",
+        "PC",
+        "Nintendo Switch",
+        "Xbox One"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 50,
+      "story": "Ein junger Mann erfährt, dass er die Wiedergeburt eines legendären Helden ist – und wird von den Mächtigen der Welt plötzlich als Bedrohung gejagt.",
+      "hinweis": "Japan 2017; erweiterte Fassung „S“ ab 2019 (Switch, später PC/PS4/Xbox One).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "horizon-forbidden-west",
+      "liste": "start",
+      "title": "Horizon Forbidden West",
+      "year": 2022,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 30,
+      "story": "Aloy zieht in den gefährlichen Westen, um eine tödliche Seuche aufzuhalten, die das Land zerstört – und trifft auf neue Stämme und Feinde.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "marvels-spider-man-2",
+      "liste": "start",
+      "title": "Marvel's Spider-Man 2",
+      "year": 2023,
+      "platforms": [
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 18,
+      "story": "Peter Parker und Miles Morales teilen sich die Rolle als Spider-Man, während Kraven der Jäger und eine finstere Macht New York bedrohen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "kingdom-come-deliverance",
+      "liste": "start",
+      "title": "Kingdom Come: Deliverance",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 40,
+      "story": "Böhmen 1403: Nach dem Überfall auf sein Dorf will der Schmiedesohn Heinrich Rache – in einem realistischen Mittelalter ohne Magie und Drachen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "ghost-of-yotei",
+      "liste": "start",
+      "title": "Ghost of Yōtei",
+      "year": 2025,
+      "platforms": [
+        "PS5"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 25,
+      "story": "Hokkaido 1603: Die Söldnerin Atsu jagt die Bande, die einst ihre Familie ausgelöscht hat – ein Rachefeldzug im Schatten des Berges Yōtei.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "xenoblade-chronicles-2",
+      "liste": "start",
+      "title": "Xenoblade Chronicles 2",
+      "year": 2017,
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 55,
+      "story": "Der junge Bergungstaucher Rex trifft auf die legendäre Klinge Pyra und begleitet sie auf der Suche nach Elysium, dem sagenumwobenen Paradies.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "tales-of-berseria",
+      "liste": "start",
+      "title": "Tales of Berseria",
+      "year": 2016,
+      "platforms": [
+        "PS4",
+        "PC"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 45,
+      "story": "Velvet Crowe, getrieben von Hass und einem dämonischen Arm, bricht aus ihrem Gefängnis aus, um Rache an dem Mann zu nehmen, der ihr alles genommen hat.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "pillars-of-eternity-ii",
+      "liste": "start",
+      "title": "Pillars of Eternity II: Deadfire",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 40,
+      "story": "Ein erwachter Gott hat deine Festung zerstört und einen Teil deiner Seele geraubt. Du jagst ihn durch ein tropisches Inselreich voller Piraten und Kolonialmächte.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "pathfinder-wrath-of-the-righteous",
+      "liste": "start",
+      "title": "Pathfinder: Wrath of the Righteous",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 80,
+      "story": "Dämonen aus dem Abyss überrennen das Land. Als Befehlshaber eines Kreuzzugs entscheidest du, welchen mythischen Pfad du einschlägst.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "dragon-age-inquisition",
+      "liste": "start",
+      "title": "Dragon Age: Inquisition",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 45,
+      "story": "Ein Riss im Himmel lässt Dämonen in die Welt strömen. Als einzige Überlebende einer Katastrophe wirst du zur Hoffnungsträgerin – und zum Kopf der Inquisition.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-witcher-2",
+      "liste": "start",
+      "title": "The Witcher 2: Assassins of Kings",
+      "year": 2011,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 25,
+      "story": "Geralt von Riva wird des Königsmordes beschuldigt und jagt den wahren Täter – mitten in den politischen Intrigen der Nördlichen Königreiche.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "grand-theft-auto-v",
+      "liste": "start",
+      "title": "Grand Theft Auto V",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 32,
+      "story": "Drei ungleiche Kriminelle – ein Ex-Bankräuber, ein Kleinganove und ein Psychopath – planen in Los Santos eine Serie waghalsiger Überfälle.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "max-payne-3",
+      "liste": "start",
+      "title": "Max Payne 3",
+      "year": 2012,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Shooter",
+      "hours": 12,
+      "story": "Der abgehalfterte Ex-Cop Max Payne arbeitet als Bodyguard in São Paulo – bis eine Entführung ihn in ein Netz aus Korruption und Gewalt zieht.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "tomb-raider-2013",
+      "liste": "start",
+      "title": "Tomb Raider",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 12,
+      "story": "Die junge Lara Croft strandet auf einer abgelegenen Insel und muss lernen zu überleben – die Geburt einer Abenteurerin.",
+      "hinweis": "Neustart der Reihe; PS4/Xbox One als „Definitive Edition“ (2014).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "assassins-creed-iv-black-flag",
+      "liste": "start",
+      "title": "Assassin's Creed IV: Black Flag",
+      "year": 2013,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 23,
+      "story": "Der Freibeuter Edward Kenway gerät im Goldenen Zeitalter der Piraterie zwischen die Fronten von Assassinen und Templern.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "shadowrun-dragonfall",
+      "liste": "start",
+      "title": "Shadowrun: Dragonfall",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Taktik-Rollenspiel",
+      "hours": 20,
+      "story": "Im anarchistischen Berlin des Jahres 2054 jagt deine Shadowrunner-Gruppe nach einem gescheiterten Auftrag einem uralten Drachen hinterher.",
+      "hinweis": "Konsolen 2022 als Teil der „Shadowrun Trilogy“.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "oxenfree",
+      "liste": "start",
+      "title": "Oxenfree",
+      "year": 2016,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "PS4",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 4,
+      "story": "Eine Gruppe Jugendlicher öffnet auf einer Inselparty versehentlich einen Riss in eine übernatürliche Welt – und muss sich dabei auch ihren eigenen Konflikten stellen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "before-your-eyes",
+      "liste": "start",
+      "title": "Before Your Eyes",
+      "year": 2021,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Adventure",
+      "hours": 1.5,
+      "story": "Eine Seele blickt auf ihr Leben zurück. Gesteuert wird mit den eigenen Augen: Jedes Blinzeln lässt Momente unwiderruflich verstreichen.",
+      "hinweis": "Steuerung per Webcam.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "her-story",
+      "liste": "start",
+      "title": "Her Story",
+      "year": 2015,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "FMV-Krimi",
+      "hours": 3,
+      "story": "Du durchsuchst eine alte Polizeidatenbank mit Verhörvideos einer Frau, deren Mann verschwunden ist – und setzt die Wahrheit Clip für Clip zusammen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "va-11-hall-a",
+      "liste": "start",
+      "title": "VA-11 Hall-A: Cyberpunk Bartender Action",
+      "year": 2016,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch"
+      ],
+      "genre": "Visual Novel",
+      "hours": 13,
+      "story": "Als Barkeeperin in einer dystopischen Cyberpunk-Stadt mixt du Drinks und hörst dir die Geschichten deiner ungewöhnlichen Gäste an.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-banner-saga",
+      "liste": "start",
+      "title": "The Banner Saga",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Taktik-Rollenspiel",
+      "hours": 11,
+      "story": "Die Sonne steht still, und eine uralte Bedrohung kehrt zurück. Menschen und gehörnte Riesen ziehen gemeinsam in einer verzweifelten Karawane durch eine nordische Welt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "this-war-of-mine",
+      "liste": "start",
+      "title": "This War of Mine",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Survival-Strategie",
+      "hours": 12,
+      "story": "In einer belagerten Stadt kämpft eine Gruppe Zivilisten ums Überleben und muss Tag für Tag schwere moralische Entscheidungen treffen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "papers-please",
+      "liste": "start",
+      "title": "Papers, Please",
+      "year": 2013,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Simulation",
+      "hours": 5,
+      "story": "Als Grenzbeamter des fiktiven Ostblockstaats Arstotzka prüfst du Pässe und wägst zwischen Pflicht, Familie und Gewissen ab.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "life-is-strange-before-the-storm",
+      "liste": "start",
+      "title": "Life is Strange: Before the Storm",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 8,
+      "story": "Drei Jahre vor dem ersten Teil freundet sich die rebellische Chloe Price mit der beliebten Rachel Amber an.",
+      "hinweis": "Switch-Fassung als Remastered Collection (2022).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "psychonauts-2",
+      "liste": "start",
+      "title": "Psychonauts 2",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Plattformer",
+      "hours": 15,
+      "story": "Der junge Psychonaut Raz taucht in die Köpfe von Agenten und Gegnern ein, um einen Maulwurf zu entlarven – eine verspielte Geschichte über psychische Gesundheit.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "batman-arkham-city",
+      "liste": "start",
+      "title": "Batman: Arkham City",
+      "year": 2011,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 13,
+      "story": "Batman landet in Arkham City, einem abgeriegelten Gefängnisbezirk Gothams, und deckt die finsteren Pläne hinter dem Projekt auf.",
+      "hinweis": "PS4/Xbox One über „Return to Arkham“, Switch über „Arkham Trilogy“.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "hellblade-senuas-sacrifice",
+      "liste": "reserve",
+      "title": "Hellblade: Senua's Sacrifice",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 7,
+      "story": "Die keltische Kriegerin Senua reist in eine nordische Unterwelt, um die Seele ihres Geliebten zu retten – begleitet von den Stimmen in ihrem Kopf.",
+      "pruefen": [
+        "Horror-Grenzfall: intensive Darstellung einer Psychose – Eignung prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "senuas-saga-hellblade-ii",
+      "liste": "reserve",
+      "title": "Senua's Saga: Hellblade II",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "Xbox Series X|S",
+        "PS5"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 8,
+      "story": "Senua reist nach Island, um ihr Volk vor Sklavenhändlern und Riesen zu schützen.",
+      "pruefen": [
+        "Horror-Grenzfall wie Teil 1 – Eignung prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "uncharted-the-lost-legacy",
+      "liste": "reserve",
+      "title": "Uncharted: The Lost Legacy",
+      "year": 2017,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 8,
+      "story": "Chloe Frazer und Söldnerin Nadine Ross suchen in Indiens Westghats nach dem legendären Stosszahn des Ganesha.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "life-is-strange-true-colors",
+      "liste": "reserve",
+      "title": "Life is Strange: True Colors",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 12,
+      "story": "Alex Chen sieht die Gefühle anderer als farbige Auren. In einer Kleinstadt in Colorado will sie die Wahrheit hinter einem Unglück herausfinden.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "as-dusk-falls",
+      "liste": "reserve",
+      "title": "As Dusk Falls",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "Xbox Series X|S",
+        "PS4",
+        "PS5"
+      ],
+      "genre": "Adventure",
+      "hours": 8,
+      "story": "Ein missglückter Raubüberfall in Arizona verbindet zwei Familien über drei Jahrzehnte hinweg.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "beyond-two-souls",
+      "liste": "reserve",
+      "title": "Beyond: Two Souls",
+      "year": 2013,
+      "platforms": [
+        "PS4",
+        "PC"
+      ],
+      "genre": "Adventure",
+      "hours": 10,
+      "story": "Jodie Holmes ist seit ihrer Geburt mit einem unsichtbaren Wesen verbunden – das Spiel begleitet sie durch 15 Jahre ihres Lebens.",
+      "hinweis": "Original PS3; PS4 2015, PC 2019.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-last-guardian",
+      "liste": "reserve",
+      "title": "The Last Guardian",
+      "year": 2016,
+      "platforms": [
+        "PS4"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 12,
+      "story": "Ein Junge erwacht in einer Ruinenstadt neben einem riesigen Mischwesen namens Trico – nur gemeinsam können die beiden entkommen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "shadow-of-the-colossus-2018",
+      "liste": "reserve",
+      "title": "Shadow of the Colossus",
+      "year": 2018,
+      "platforms": [
+        "PS4"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 7,
+      "story": "Ein junger Wanderer betritt ein verbotenes Land, um sechzehn Kolosse zu besiegen – in der Hoffnung, ein verlorenes Leben zurückzuholen.",
+      "typ": "remake",
+      "hinweis": "Remake des PS2-Originals (2005).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "star-wars-jedi-survivor",
+      "liste": "reserve",
+      "title": "Star Wars Jedi: Survivor",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 25,
+      "story": "Fünf Jahre später kämpft Cal Kestis noch immer gegen das Imperium – und muss entscheiden, wie weit er für seine Sache zu gehen bereit ist.",
+      "pruefen": [
+        "Plattformen PS4/Xbox One (Portierung 2025) – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "spider-man-miles-morales",
+      "liste": "reserve",
+      "title": "Marvel's Spider-Man: Miles Morales",
+      "year": 2020,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 8,
+      "story": "Der junge Miles Morales muss in seiner neuen Heimat Harlem beweisen, dass er als Spider-Man bestehen kann.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "mafia-definitive-edition",
+      "liste": "reserve",
+      "title": "Mafia: Definitive Edition",
+      "year": 2020,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 12,
+      "story": "1930: Taxifahrer Tommy Angelo gerät zufällig in die Welt der Mafia von Lost Heaven und steigt in der Familie Salieri auf.",
+      "typ": "remake",
+      "hinweis": "Vollständiges Remake von Mafia (2002).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "mafia-the-old-country",
+      "liste": "reserve",
+      "title": "Mafia: The Old Country",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 12,
+      "story": "Sizilien um 1900: Enzo Favara arbeitet sich aus den Schwefelminen in eine Mafiafamilie hoch.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "split-fiction",
+      "liste": "reserve",
+      "title": "Split Fiction",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S",
+        "Nintendo Switch 2"
+      ],
+      "genre": "Koop-Adventure",
+      "hours": 14,
+      "story": "Zwei Autorinnen werden in ihre eigenen Geschichten gesogen – eine Sci-Fi-, eine Fantasy-Welt – und können nur gemeinsam entkommen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "a-way-out",
+      "liste": "reserve",
+      "title": "A Way Out",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Koop-Adventure",
+      "hours": 6,
+      "story": "Zwei Häftlinge planen gemeinsam den Ausbruch – ein Abenteuer, das nur zu zweit gespielt werden kann.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "hades-ii",
+      "liste": "reserve",
+      "title": "Hades II",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "Nintendo Switch 2"
+      ],
+      "genre": "Roguelike",
+      "hours": 25,
+      "story": "Melinoë, Prinzessin der Unterwelt, zieht gegen den Titanen der Zeit in den Kampf, der ihre Familie gefangen hält.",
+      "hinweis": "Early Access 2024, Vollversion 2025.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "ori-and-the-will-of-the-wisps",
+      "liste": "reserve",
+      "title": "Ori and the Will of the Wisps",
+      "year": 2020,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Plattformer",
+      "hours": 12,
+      "story": "Ori sucht in einem fremden, kranken Land nach seiner verlorenen Freundin Ku.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "child-of-light",
+      "liste": "reserve",
+      "title": "Child of Light",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 10,
+      "story": "Die junge Prinzessin Aurora erwacht im Märchenland Lemuria und muss Sonne, Mond und Sterne zurückholen – komplett in Reimen erzählt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "inside",
+      "liste": "reserve",
+      "title": "Inside",
+      "year": 2016,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "PS4",
+        "Nintendo Switch"
+      ],
+      "genre": "Puzzle-Plattformer",
+      "hours": 4,
+      "story": "Ein Junge flieht durch eine düstere, dystopische Welt, in der Menschen kontrolliert und manipuliert werden – ganz ohne Worte erzählt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "stray",
+      "liste": "reserve",
+      "title": "Stray",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 5,
+      "story": "Eine streunende Katze stürzt in eine abgeschottete Stadt voller Roboter und sucht den Weg zurück an die Oberfläche.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "chicory-a-colorful-tale",
+      "liste": "reserve",
+      "title": "Chicory: A Colorful Tale",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Nintendo Switch",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Adventure",
+      "hours": 10,
+      "story": "Hund Pizza erbt den magischen Pinsel der grossen Malerin Chicory und muss eine farblos gewordene Welt neu bemalen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "unpacking",
+      "liste": "reserve",
+      "title": "Unpacking",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "Xbox One",
+        "PS4",
+        "PS5"
+      ],
+      "genre": "Puzzle",
+      "hours": 4,
+      "story": "Beim Auspacken von Umzugskisten über mehrere Lebensjahre entsteht ganz ohne Worte das Porträt einer Frau.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "florence",
+      "liste": "reserve",
+      "title": "Florence",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 0.5,
+      "story": "Die 25-jährige Florence verliebt sich zum ersten Mal – eine kurze interaktive Graphic Novel über Liebe und Selbstfindung.",
+      "pruefen": [
+        "Jahr: 2018 = Mobile-Release; PC/Switch erst 2020 – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "coffee-talk",
+      "liste": "reserve",
+      "title": "Coffee Talk",
+      "year": 2020,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Visual Novel",
+      "hours": 5,
+      "story": "In einem nächtlichen Café in einem alternativen Seattle hörst du bei einer Tasse Kaffee den Sorgen von Elfen, Orks und Werwölfen zu.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "oneshot",
+      "liste": "reserve",
+      "title": "OneShot",
+      "year": 2016,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "Xbox One"
+      ],
+      "genre": "Adventure",
+      "hours": 5,
+      "story": "Das Kind Niko erwacht in einer Welt ohne Sonne und soll eine Glühbirne zum höchsten Turm tragen – mit dir als Mitspieler, den es direkt anspricht.",
+      "hinweis": "Konsolen 2022 als „World Machine Edition“.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "deltarune",
+      "liste": "reserve",
+      "title": "Deltarune",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS4",
+        "PS5",
+        "Nintendo Switch 2"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 15,
+      "story": "Kris und Susie stürzen in eine geheimnisvolle Dunkle Welt und erfahren von einer Prophezeiung über das Gleichgewicht von Licht und Dunkelheit.",
+      "pruefen": [
+        "Jahr: Kapitel 1 2018, Vollversion (Kap. 1–4) 2025; PS5/Switch 2 – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "a-space-for-the-unbound",
+      "liste": "reserve",
+      "title": "A Space for the Unbound",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 8,
+      "story": "Indonesien, späte 1990er: Atma und Raya erleben ihren letzten Sommer vor dem Schulabschluss – in einer Kleinstadt, in der die Realität zu bröckeln beginnt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "road-96",
+      "liste": "reserve",
+      "title": "Road 96",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Adventure",
+      "hours": 8,
+      "story": "In einem autoritären Staat versuchen Jugendliche kurz vor einer Wahl, per Anhalter zur Grenze zu fliehen – jede Reise verläuft anders.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "1000xresist",
+      "liste": "reserve",
+      "title": "1000xRESIST",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 13,
+      "story": "Nach einer ausserirdischen Seuche verehren Klone ihre unsterbliche „Allmutter“ – bis eine von ihnen in deren Erinnerungen eintaucht.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-case-of-the-golden-idol",
+      "liste": "reserve",
+      "title": "The Case of the Golden Idol",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "Nintendo Switch"
+      ],
+      "genre": "Puzzle-Adventure",
+      "hours": 8,
+      "story": "Über Jahrzehnte hinweg untersuchst du eine Reihe rätselhafter Todesfälle, die alle mit einem goldenen Götzenbild verbunden sind.",
+      "pruefen": [
+        "Weitere Konsolen (PS/Xbox) – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "norco",
+      "liste": "reserve",
+      "title": "Norco",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 5,
+      "story": "Kay kehrt nach dem Tod ihrer Mutter in die Industrievorstädte Louisianas zurück und sucht ihren verschwundenen Bruder.",
+      "pruefen": [
+        "Konsolenfassungen (2023) – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "citizen-sleeper-2",
+      "liste": "reserve",
+      "title": "Citizen Sleeper 2: Starward Vector",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 12,
+      "story": "Auf der Flucht vor einer Söldnerbande stellst du in den Weiten eines Sternenhaufens eine Crew zusammen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "venba",
+      "liste": "reserve",
+      "title": "Venba",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Narratives Kochspiel",
+      "hours": 1.5,
+      "story": "Eine indische Familie wandert in den 1980er-Jahren nach Kanada aus – erzählt über das Nachkochen verlorener Familienrezepte.",
+      "pruefen": [
+        "Plattformen – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "heavens-vault",
+      "liste": "reserve",
+      "title": "Heaven's Vault",
+      "year": 2019,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 15,
+      "story": "Archäologin Aliya Elasra entschlüsselt eine uralte Sprache, um einen verschwundenen Robotiker in einem Nebel aus Mondwelten zu finden.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "tacoma",
+      "liste": "reserve",
+      "title": "Tacoma",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "PS4"
+      ],
+      "genre": "Adventure",
+      "hours": 3,
+      "story": "Auf einer verlassenen Raumstation rekonstruierst du per Augmented Reality die letzten Tage der Crew.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "everybodys-gone-to-the-rapture",
+      "liste": "reserve",
+      "title": "Everybody's Gone to the Rapture",
+      "year": 2015,
+      "platforms": [
+        "PS4",
+        "PC"
+      ],
+      "genre": "Adventure",
+      "hours": 5,
+      "story": "In einem verlassenen englischen Dorf erzählen Lichtgestalten von den Bewohnern und dem rätselhaften Ereignis, das alle verschwinden liess.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-talos-principle",
+      "liste": "reserve",
+      "title": "The Talos Principle",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Puzzle",
+      "hours": 15,
+      "story": "Ein Androide löst in antiken Ruinen die Prüfungen einer allmächtigen Stimme – und stellt sich Fragen nach Bewusstsein und Freiheit.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-talos-principle-2",
+      "liste": "reserve",
+      "title": "The Talos Principle 2",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Puzzle",
+      "hours": 25,
+      "story": "In einer Zukunft, in der Roboter das Erbe der Menschheit fortführen, erforscht eine Expedition eine rätselhafte Megastruktur.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "80-days",
+      "liste": "reserve",
+      "title": "80 Days",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "Nintendo Switch"
+      ],
+      "genre": "Interaktive Fiktion",
+      "hours": 10,
+      "story": "Als Diener Passepartout reist du mit Phileas Fogg in 80 Tagen um eine Steampunk-Welt.",
+      "pruefen": [
+        "Jahr: 2014 = Mobile-Release; PC 2015 – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "thimbleweed-park",
+      "liste": "reserve",
+      "title": "Thimbleweed Park",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "PS4",
+        "Nintendo Switch"
+      ],
+      "genre": "Point & Click",
+      "hours": 12,
+      "story": "In einer schrulligen Kleinstadt untersuchen zwei Bundesagenten eine Leiche – und merken, dass jeder Bewohner etwas verbirgt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "grim-fandango-remastered",
+      "liste": "reserve",
+      "title": "Grim Fandango Remastered",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch",
+        "Xbox One"
+      ],
+      "genre": "Point & Click",
+      "hours": 12,
+      "story": "Manny Calavera verkauft im Land der Toten Reisepakete ins Jenseits – und deckt dabei eine Verschwörung auf.",
+      "typ": "remaster",
+      "hinweis": "Remaster des Originals von 1998.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "ghost-trick-phantom-detective",
+      "liste": "reserve",
+      "title": "Ghost Trick: Phantom Detective",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch",
+        "Xbox One"
+      ],
+      "genre": "Puzzle-Adventure",
+      "hours": 12,
+      "story": "Ein Geist ohne Erinnerung kann Gegenstände bewegen und Tote retten – ihm bleibt eine Nacht, um seinen eigenen Mord aufzuklären.",
+      "typ": "remaster",
+      "hinweis": "Remaster des DS-Originals (2010).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "lost-records-bloom-and-rage",
+      "liste": "reserve",
+      "title": "Lost Records: Bloom & Rage",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Adventure",
+      "hours": 12,
+      "story": "1995 verbringen vier Teenagerinnen einen unvergesslichen Sommer – 27 Jahre später treffen sie sich wieder, um ein altes Versprechen einzulösen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "dispatch",
+      "liste": "reserve",
+      "title": "Dispatch",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "PS5"
+      ],
+      "genre": "Adventure",
+      "hours": 8,
+      "story": "Ein Superheld, der seine Kräfte verloren hat, koordiniert als Einsatzleiter eine Truppe chaotischer Ex-Schurken.",
+      "pruefen": [
+        "Plattformen/Jahr – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "south-of-midnight",
+      "liste": "reserve",
+      "title": "South of Midnight",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 12,
+      "story": "Im amerikanischen Süden flickt Hazel als „Weberin“ zerrissene Bande zwischen Menschen und Fabelwesen wieder zusammen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-alters",
+      "liste": "reserve",
+      "title": "The Alters",
+      "year": 2025,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Survival-Management",
+      "hours": 20,
+      "story": "Auf einem fremden Planeten gestrandet, erschafft Jan Dolski alternative Versionen seiner selbst – jede mit einem anderen Lebensweg.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "indiana-jones-and-the-great-circle",
+      "liste": "reserve",
+      "title": "Indiana Jones and the Great Circle",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "Xbox Series X|S",
+        "PS5"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 15,
+      "story": "1937 reist Indiana Jones um die Welt, um vor den Nazis das Geheimnis eines Rings uralter Kultstätten zu lüften.",
+      "pruefen": [
+        "Plattform Switch 2 (angekündigt 2026) nicht eingetragen – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "banishers-ghosts-of-new-eden",
+      "liste": "reserve",
+      "title": "Banishers: Ghosts of New Eden",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 25,
+      "story": "Im Neuengland des 17. Jahrhunderts stehen die Geisterjäger Antea und Red vor einer quälenden Wahl, als Antea selbst zum Geist wird.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "kena-bridge-of-spirits",
+      "liste": "reserve",
+      "title": "Kena: Bridge of Spirits",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 10,
+      "story": "Die junge Geisterführerin Kena hilft verlorenen Seelen loszulassen und sucht einen heiligen Bergschrein.",
+      "pruefen": [
+        "Xbox-Fassung – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "titanfall-2",
+      "liste": "reserve",
+      "title": "Titanfall 2",
+      "year": 2016,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Shooter",
+      "hours": 6,
+      "story": "Schütze Jack Cooper wird unverhofft zum Piloten und baut eine besondere Bindung zu seinem Titan BT-7274 auf.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "final-fantasy-xv",
+      "liste": "reserve",
+      "title": "Final Fantasy XV",
+      "year": 2016,
+      "platforms": [
+        "PS4",
+        "Xbox One",
+        "PC"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 25,
+      "story": "Prinz Noctis bricht mit seinen drei besten Freunden zu einem Roadtrip auf – bis seine Heimat angegriffen wird.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "kingdom-hearts-iii",
+      "liste": "reserve",
+      "title": "Kingdom Hearts III",
+      "year": 2019,
+      "platforms": [
+        "PS4",
+        "Xbox One",
+        "PC"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 30,
+      "story": "Sora, Donald und Goofy stellen sich in Disney-Welten dem entscheidenden Kampf gegen Xehanort.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "tales-of-arise",
+      "liste": "reserve",
+      "title": "Tales of Arise",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 40,
+      "story": "Ein maskierter Sklave ohne Schmerzempfinden und eine Frau, deren Berührung Schmerz verursacht, kämpfen gegen 300 Jahre Unterdrückung.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "octopath-traveler-ii",
+      "liste": "reserve",
+      "title": "Octopath Traveler II",
+      "year": 2023,
+      "platforms": [
+        "Nintendo Switch",
+        "PS4",
+        "PS5",
+        "PC",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 60,
+      "story": "Acht Reisende mit eigenen Geschichten durchqueren die Welt Solistia – in HD-2D-Pixeloptik.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "triangle-strategy",
+      "liste": "reserve",
+      "title": "Triangle Strategy",
+      "year": 2022,
+      "platforms": [
+        "Nintendo Switch",
+        "PC"
+      ],
+      "genre": "Taktik-Rollenspiel",
+      "hours": 50,
+      "story": "Ein junger Lord muss in einem Krieg um Salz und Eisen Entscheidungen treffen, über die seine Gefährten per Abstimmung mitbestimmen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "unicorn-overlord",
+      "liste": "reserve",
+      "title": "Unicorn Overlord",
+      "year": 2024,
+      "platforms": [
+        "Nintendo Switch",
+        "PS4",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Taktik-Rollenspiel",
+      "hours": 50,
+      "story": "Prinz Alain sammelt eine Armee, um das Königreich seiner Mutter von einem Usurpator zurückzuerobern.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "sea-of-stars",
+      "liste": "reserve",
+      "title": "Sea of Stars",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 30,
+      "story": "Zwei Kinder der Sonnenwende bekämpfen die Monster eines bösen Alchemisten – ein Retro-Rollenspiel mit grossem Herz.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "chained-echoes",
+      "liste": "reserve",
+      "title": "Chained Echoes",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 30,
+      "story": "Auf einem vom Krieg zerrissenen Kontinent gerät eine bunt gemischte Gruppe in eine Verschwörung um einen fragilen Frieden.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "xenoblade-chronicles-de",
+      "liste": "reserve",
+      "title": "Xenoblade Chronicles: Definitive Edition",
+      "year": 2020,
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 50,
+      "story": "Nachdem Maschinenwesen seine Heimatkolonie angegriffen haben, zieht Shulk mit dem mysteriösen Schwert Monado los.",
+      "typ": "remaster",
+      "hinweis": "Remaster des Wii-Originals (2010).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "nier-replicant",
+      "liste": "reserve",
+      "title": "NieR Replicant ver.1.22474487139...",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 25,
+      "story": "Ein junger Mann sucht ein Heilmittel für seine schwer kranke Schwester – und stösst dabei auf die Wahrheit über seine Welt.",
+      "typ": "remaster",
+      "hinweis": "Überarbeitete Neuauflage von NieR (2010).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "trails-in-the-sky-1st-chapter",
+      "liste": "reserve",
+      "title": "Trails in the Sky 1st Chapter",
+      "year": 2025,
+      "platforms": [
+        "Nintendo Switch",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Rundenbasiertes Rollenspiel",
+      "hours": 35,
+      "story": "Estelle und ihr Adoptivbruder Joshua beginnen ihre Ausbildung als Bracer und reisen durch das Königreich Liberl.",
+      "typ": "remake",
+      "hinweis": "Remake von Trails in the Sky (2004).",
+      "pruefen": [
+        "Plattformen (inkl. Switch 2) – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "pillars-of-eternity",
+      "liste": "reserve",
+      "title": "Pillars of Eternity",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 35,
+      "story": "Nach einem übernatürlichen Ereignis kannst du in die Seelen anderer blicken – und gehst einer Plage nach, bei der Kinder ohne Seele geboren werden.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "tyranny",
+      "liste": "reserve",
+      "title": "Tyranny",
+      "year": 2016,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 25,
+      "story": "Der Dunkle Herrscher hat gesiegt – als sein Richter setzt du in den eroberten Ländern seine Gesetze durch.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "torment-tides-of-numenera",
+      "liste": "reserve",
+      "title": "Torment: Tides of Numenera",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 25,
+      "story": "Als zurückgelassene Hülle eines unsterblichen Wesens suchst du in einer fernen Zukunft nach dem Sinn deiner Existenz.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-outer-worlds",
+      "liste": "reserve",
+      "title": "The Outer Worlds",
+      "year": 2019,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 15,
+      "story": "Aus dem Kälteschlaf erweckt, gerätst du in einer von Konzernen beherrschten Weltraumkolonie in eine Verschwörung.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "fallout-4",
+      "liste": "reserve",
+      "title": "Fallout 4",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 27,
+      "story": "200 Jahre nach dem Atomkrieg steigt ein Überlebender aus Vault 111 und sucht im Ödland von Boston nach seinem entführten Sohn.",
+      "pruefen": [
+        "PS5/Xbox Series: Next-Gen-Update (2024) – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "dishonored",
+      "liste": "reserve",
+      "title": "Dishonored",
+      "year": 2012,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 12,
+      "story": "Leibwächter Corvo wird für den Mord an der Kaiserin verurteilt und nimmt mit übernatürlichen Kräften Rache.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "deus-ex-mankind-divided",
+      "liste": "reserve",
+      "title": "Deus Ex: Mankind Divided",
+      "year": 2016,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 22,
+      "story": "Zwei Jahre nach einem verheerenden Zwischenfall werden Menschen mit Implantaten ausgegrenzt – Adam Jensen jagt eine Terrorgruppe.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "batman-arkham-knight",
+      "liste": "reserve",
+      "title": "Batman: Arkham Knight",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 16,
+      "story": "Scarecrow droht Gotham mit einem Giftgasanschlag, und ein mysteriöser Arkham Knight stellt sich Batman entgegen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "batman-arkham-shadow",
+      "liste": "reserve",
+      "title": "Batman: Arkham Shadow",
+      "year": 2024,
+      "platforms": [
+        "Meta Quest 3"
+      ],
+      "genre": "VR-Action-Adventure",
+      "hours": 15,
+      "story": "Ein junger Batman ermittelt undercover im Gefängnis Blackgate gegen den geheimnisvollen Rattenkönig.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "asgards-wrath-2",
+      "liste": "reserve",
+      "title": "Asgard's Wrath 2",
+      "year": 2023,
+      "platforms": [
+        "Meta Quest 3"
+      ],
+      "genre": "VR-Action-Rollenspiel",
+      "hours": 35,
+      "story": "Als kosmischer Wächter schlüpfst du in die Körper sterblicher Helden, um das alte Ägypten vor dem Gott Seth zu retten.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "moss",
+      "liste": "reserve",
+      "title": "Moss",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Meta Quest 3"
+      ],
+      "genre": "VR-Adventure",
+      "hours": 4,
+      "story": "Als stiller Begleiter hilfst du der kleinen Maus Quill, ihren Onkel zu retten – ein VR-Märchen wie aus einem Bilderbuch.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "red-matter-2",
+      "liste": "reserve",
+      "title": "Red Matter 2",
+      "year": 2022,
+      "platforms": [
+        "Meta Quest 3",
+        "PC"
+      ],
+      "genre": "VR-Adventure",
+      "hours": 6,
+      "story": "Agentin Sasha kämpft sich in einem retrofuturistischen Kalten Krieg durch verlassene Forschungsanlagen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "rise-of-the-tomb-raider",
+      "liste": "reserve",
+      "title": "Rise of the Tomb Raider",
+      "year": 2015,
+      "platforms": [
+        "Xbox One",
+        "PC",
+        "PS4"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 15,
+      "story": "Lara Croft sucht in Sibirien nach der legendären Stadt Kitesch und dem Geheimnis der Unsterblichkeit.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "assassins-creed-origins",
+      "liste": "reserve",
+      "title": "Assassin's Creed Origins",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 30,
+      "story": "Im ptolemäischen Ägypten wird der Medjai Bayek zum Rächer – und zum Gründer einer Bruderschaft.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "assassins-creed-odyssey",
+      "liste": "reserve",
+      "title": "Assassin's Creed Odyssey",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 45,
+      "story": "Im Peloponnesischen Krieg sucht ein spartanischer Söldner nach seiner Familie und seinem Schicksal.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "far-cry-3",
+      "liste": "reserve",
+      "title": "Far Cry 3",
+      "year": 2012,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Shooter",
+      "hours": 17,
+      "story": "Jason Brody strandet auf einer tropischen Insel, auf der der Pirat Vaas seine Freunde gefangen hält.",
+      "hinweis": "PS4/Xbox One als „Classic Edition“ (2018).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "pyre",
+      "liste": "reserve",
+      "title": "Pyre",
+      "year": 2017,
+      "platforms": [
+        "PC",
+        "PS4"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 12,
+      "story": "Eine Gruppe Verbannter kämpft in mystischen Ritualen um ihre Freiheit – du begleitest sie als „Leser“.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "transistor",
+      "liste": "reserve",
+      "title": "Transistor",
+      "year": 2014,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 6,
+      "story": "Die Sängerin Red verliert ihre Stimme und gelangt an ein sprechendes Schwert, mit dem sie eine digitale Stadt vor dem Zerfall retten will.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "bastion",
+      "liste": "reserve",
+      "title": "Bastion",
+      "year": 2011,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 6,
+      "story": "Ein Junge erwacht nach einer Katastrophe – ein Erzähler begleitet ihn, während er die Bruchstücke seiner Welt wieder zusammensetzt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "season-a-letter-to-the-future",
+      "liste": "reserve",
+      "title": "Season: A Letter to the Future",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5"
+      ],
+      "genre": "Adventure",
+      "hours": 10,
+      "story": "Eine junge Frau fährt mit dem Fahrrad durch ein Tal, um Erinnerungen zu sammeln, bevor eine rätselhafte neue Jahreszeit alles verändert.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "wandersong",
+      "liste": "reserve",
+      "title": "Wandersong",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Adventure",
+      "hours": 10,
+      "story": "Ein fröhlicher Barde will die Welt nicht mit dem Schwert, sondern mit Gesang vor dem Untergang retten.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "the-beginners-guide",
+      "liste": "reserve",
+      "title": "The Beginner's Guide",
+      "year": 2015,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "Adventure",
+      "hours": 1.5,
+      "story": "Entwickler Davey Wreden führt dich durch die unveröffentlichten Spiele eines Freundes – eine sehr persönliche Erzählung über Kreativität.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "neva",
+      "liste": "reserve",
+      "title": "Neva",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 5,
+      "story": "Alba und die junge Wölfin Neva wachsen über vier Jahreszeiten zusammen auf, während eine Dunkelheit die Welt verschlingt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "star-wars-the-old-republic",
+      "liste": "reserve",
+      "title": "Star Wars: The Old Republic",
+      "year": 2011,
+      "platforms": [
+        "PC"
+      ],
+      "genre": "MMORPG",
+      "hours": 40,
+      "story": "Acht Klassengeschichten im Krieg zwischen Galaktischer Republik und Sith-Imperium, Jahrtausende vor den Filmen.",
+      "pruefen": [
+        "Spielzeit (pro Klassengeschichte) – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "yakuza-kiwami-2",
+      "liste": "reserve",
+      "title": "Yakuza Kiwami 2",
+      "year": 2017,
+      "platforms": [
+        "PS4",
+        "PC",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 20,
+      "story": "Kiryu muss einen drohenden Krieg zwischen dem Tojo-Clan und der Omi-Allianz verhindern – und trifft auf den „Drachen von Kansai“.",
+      "typ": "remake",
+      "hinweis": "Remake von Yakuza 2 (2006).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "yakuza-6",
+      "liste": "reserve",
+      "title": "Yakuza 6: The Song of Life",
+      "year": 2016,
+      "platforms": [
+        "PS4",
+        "PC",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 20,
+      "story": "Kiryu kommt aus dem Gefängnis und sucht im beschaulichen Hiroshima nach der Wahrheit über einen Unfall in seiner Ziehfamilie.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "judgment",
+      "liste": "reserve",
+      "title": "Judgment",
+      "year": 2018,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "Xbox Series X|S",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 30,
+      "story": "Ex-Anwalt Takayuki Yagami ermittelt als Privatdetektiv in Kamurocho gegen einen Serienmörder.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "lost-judgment",
+      "liste": "reserve",
+      "title": "Lost Judgment",
+      "year": 2021,
+      "platforms": [
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "PC"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 30,
+      "story": "Yagami untersucht eine Mobbing-Affäre an einer Schule, die mit einem rätselhaften Mord verknüpft ist.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "like-a-dragon-gaiden",
+      "liste": "reserve",
+      "title": "Like a Dragon Gaiden: The Man Who Erased His Name",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 12,
+      "story": "Kiryu, der Mann, der seinen Namen auslöschte, arbeitet im Verborgenen als Agent – und wird in einen neuen Machtkampf hineingezogen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "ai-the-somnium-files-nirvana-initiative",
+      "liste": "reserve",
+      "title": "AI: The Somnium Files – nirvanA Initiative",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Nintendo Switch",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Adventure",
+      "hours": 30,
+      "story": "Zwei Ermittler untersuchen Mordserien im Abstand von sechs Jahren, bei denen halbierte Leichen gefunden werden.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "crisis-core-reunion",
+      "liste": "reserve",
+      "title": "Crisis Core –Final Fantasy VII– Reunion",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 15,
+      "story": "Der SOLDAT Zack Fair untersucht das Verschwinden eines Elitekämpfers – die Vorgeschichte zu Final Fantasy VII.",
+      "typ": "remaster",
+      "hinweis": "Überarbeitung des PSP-Originals (2007).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "live-a-live",
+      "liste": "reserve",
+      "title": "Live A Live",
+      "year": 2022,
+      "platforms": [
+        "Nintendo Switch",
+        "PS4",
+        "PS5",
+        "PC"
+      ],
+      "genre": "Rollenspiel",
+      "hours": 25,
+      "story": "Sieben Helden aus verschiedenen Epochen – von der Steinzeit bis in die ferne Zukunft – erleben ihre eigenen Geschichten.",
+      "typ": "remake",
+      "hinweis": "Remake des SNES-Originals (1994).",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "zelda-tears-of-the-kingdom",
+      "liste": "reserve",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "year": 2023,
+      "platforms": [
+        "Nintendo Switch",
+        "Nintendo Switch 2"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 60,
+      "story": "Link und Prinzessin Zelda stossen unter Schloss Hyrule auf eine uralte Macht, die das Land erschüttert und Inseln in den Himmel hebt.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "life-is-strange-double-exposure",
+      "liste": "reserve",
+      "title": "Life is Strange: Double Exposure",
+      "year": 2024,
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox Series X|S",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 12,
+      "story": "Max Caulfield arbeitet als Fotografin an einer Universität. Nach dem Tod einer Freundin entdeckt sie, dass sie zwischen zwei Realitäten wechseln kann.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "gris",
+      "liste": "reserve",
+      "title": "Gris",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS4"
+      ],
+      "genre": "Plattformer",
+      "hours": 4,
+      "story": "Eine junge Frau verarbeitet in einer aquarellartigen Welt Schmerz und Verlust – fast ganz ohne Worte.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "elden-ring",
+      "liste": "reserve",
+      "title": "Elden Ring",
+      "year": 2022,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 55,
+      "story": "Als Befleckter kehrst du ins Zwischenland zurück, um den zerbrochenen Eldenring wiederherzustellen und Eldenfürst zu werden.",
+      "pruefen": [
+        "Switch-2-Fassung nicht eingetragen – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "sekiro",
+      "liste": "reserve",
+      "title": "Sekiro: Shadows Die Twice",
+      "year": 2019,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 30,
+      "story": "Im Japan der Sengoku-Zeit will der Shinobi Wolf seinen entführten jungen Herrn retten.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "hogwarts-legacy",
+      "liste": "reserve",
+      "title": "Hogwarts Legacy",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "PS4",
+        "PS5",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Nintendo Switch",
+        "Nintendo Switch 2"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 26,
+      "story": "Im 19. Jahrhundert kommt eine neue Schülerin oder ein neuer Schüler direkt in die fünfte Klasse von Hogwarts – und trägt ein uraltes magisches Geheimnis in sich.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "metal-gear-solid-v",
+      "liste": "reserve",
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "year": 2015,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 46,
+      "story": "Neun Jahre nach einem Anschlag erwacht Big Boss aus dem Koma und baut eine Söldnerarmee auf, um Rache zu nehmen.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "wasteland-3",
+      "liste": "reserve",
+      "title": "Wasteland 3",
+      "year": 2020,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Taktik-Rollenspiel",
+      "hours": 50,
+      "story": "Ein Trupp Desert Rangers kommt ins eisige Colorado, um einem selbsternannten Patriarchen zu helfen – im Tausch gegen Hilfe für Arizona.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "valkyria-chronicles-4",
+      "liste": "reserve",
+      "title": "Valkyria Chronicles 4",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "genre": "Taktik-Rollenspiel",
+      "hours": 35,
+      "story": "Eine Kompanie von Freunden aus Kindertagen kämpft im Zweiten Europäischen Krieg einen verzweifelten Feldzug.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "ni-no-kuni-ii",
+      "liste": "reserve",
+      "title": "Ni no Kuni II: Revenant Kingdom",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4"
+      ],
+      "genre": "Action-Rollenspiel",
+      "hours": 35,
+      "story": "Der junge König Evan wird aus seinem Reich vertrieben und will ein neues Königreich gründen, in dem alle glücklich leben.",
+      "pruefen": [
+        "Switch-Fassung – prüfen"
+      ],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "shadow-of-the-tomb-raider",
+      "liste": "reserve",
+      "title": "Shadow of the Tomb Raider",
+      "year": 2018,
+      "platforms": [
+        "PC",
+        "PS4",
+        "Xbox One"
+      ],
+      "genre": "Action-Adventure",
+      "hours": 15,
+      "story": "Lara Croft will in Südamerika eine Maya-Apokalypse aufhalten, die sie selbst ausgelöst hat.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "twelve-minutes",
+      "liste": "reserve",
+      "title": "Twelve Minutes",
+      "year": 2021,
+      "platforms": [
+        "PC",
+        "Xbox One",
+        "Xbox Series X|S",
+        "PS4",
+        "PS5",
+        "Nintendo Switch"
+      ],
+      "genre": "Adventure",
+      "hours": 6,
+      "story": "Ein Mann steckt in einer Zeitschleife: Immer wieder wiederholen sich dieselben zwölf Minuten eines Abends mit seiner Frau.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    },
+    {
+      "id": "oxenfree-ii",
+      "liste": "reserve",
+      "title": "Oxenfree II: Lost Signals",
+      "year": 2023,
+      "platforms": [
+        "PC",
+        "Nintendo Switch",
+        "PS4",
+        "PS5"
+      ],
+      "genre": "Adventure",
+      "hours": 6,
+      "story": "Riley kehrt in ihre Heimatstadt zurück, um seltsame Funkstörungen zu untersuchen – und stösst auf ein altes Geheimnis.",
+      "pruefen": [],
+      "rawgId": null,
+      "rawgSlug": null,
+      "cover": null
+    }
+  ]
+}

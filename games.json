@@ -2042,15 +2042,14 @@
       "genre": "Action-Adventure",
       "hours": 7,
       "story": "Die keltische Kriegerin Senua reist in eine nordische Unterwelt, um die Seele ihres Geliebten zu retten – begleitet von den Stimmen in ihrem Kopf.",
-      "pruefen": [
-        "Horror-Grenzfall: intensive Darstellung einer Psychose – Eignung bitte selbst entscheiden"
-      ],
+      "pruefen": [],
       "rawgId": 12536,
       "rawgSlug": "hellblade-senuas-sacrifice",
       "cover": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg",
       "bestaetigt": [
         "RAWG: Plattform nicht bei RAWG gelistet: Xbox Series X|S"
-      ]
+      ],
+      "hinweis": "Intensive Darstellung einer Psychose, teils verstörende Szenen (kein Horrorspiel)."
     },
     {
       "id": "senuas-saga-hellblade-ii",
@@ -2065,13 +2064,12 @@
       "genre": "Action-Adventure",
       "hours": 8,
       "story": "Senua reist nach Island, um ihr Volk vor Sklavenhändlern und Riesen zu schützen.",
-      "pruefen": [
-        "Horror-Grenzfall wie Teil 1 – Eignung bitte selbst entscheiden"
-      ],
+      "pruefen": [],
       "rawgId": 398401,
       "rawgSlug": "senuas-saga-hellblade-ii",
       "cover": "https://media.rawg.io/media/games/b5c/b5ced2e44396160e62ff8d70e3adda71.jpg",
-      "bestaetigt": []
+      "bestaetigt": [],
+      "hinweis": "Intensive Darstellung einer Psychose, teils verstörende Szenen (kein Horrorspiel)."
     },
     {
       "id": "uncharted-the-lost-legacy",

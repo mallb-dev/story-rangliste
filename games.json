@@ -1766,17 +1766,17 @@
       "platforms": [
         "PC",
         "PS4",
-        "Xbox One"
+        "Xbox One",
+        "Nintendo Switch"
       ],
       "genre": "Action-Adventure",
       "hours": 23,
       "story": "Der Freibeuter Edward Kenway gerät im Goldenen Zeitalter der Piraterie zwischen die Fronten von Assassinen und Templern.",
-      "pruefen": [
-        "RAWG: zusätzlich bei RAWG gelistet: Nintendo Switch"
-      ],
+      "pruefen": [],
       "rawgId": 3841,
       "rawgSlug": "assassins-creed-iv-black-flag",
-      "cover": "https://media.rawg.io/media/games/849/849414b978db37d4563ff9e4b0d3a787.jpg"
+      "cover": "https://media.rawg.io/media/games/849/849414b978db37d4563ff9e4b0d3a787.jpg",
+      "hinweis": "Switch-Fassung 2019 in der „Rebel Collection“."
     },
     {
       "id": "shadowrun-dragonfall",

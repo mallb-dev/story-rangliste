@@ -12,6 +12,9 @@
  *   RAWG_API_KEY   (Pflicht, kommt aus dem Repository-Secret)
  *   NUR_NEUE=1     nur Titel ohne rawgId abgleichen
  *
+ * Hinweis bestätigen: den exakten „RAWG: …“-Text in das Feld "bestaetigt" (Array) kopieren,
+ * dann wird er bei künftigen Läufen nicht mehr gemeldet.
+ *
  * Manuelle Zuordnung: Feld "rawgSlugFix" im Spiel setzen (z. B. "the-last-of-us-part-i"),
  * dann wird genau dieses RAWG-Spiel verwendet und nicht gesucht.
  */
@@ -72,8 +75,10 @@ function norm(s) {
     .filter((w) => !['the', 'a', 'of', 'and'].includes(w))
     .join(' ');
 }
+// Zusätze wie „(2018)“ oder „(itch)“ im RAWG-Namen ignorieren
+const stripParen = (s) => s.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
 function similarity(a, b) {
-  const A = norm(a), B = norm(b);
+  const A = norm(stripParen(a)), B = norm(stripParen(b));
   if (A === B) return 1;
   const ta = new Set(A.split(' ')), tb = new Set(B.split(' '));
   const inter = [...ta].filter((t) => tb.has(t)).length;
@@ -90,7 +95,10 @@ function score(game, cand) {
   let s = sim * 100 - Math.min(dy, 10) * 4;
   // Remake/Remaster: die neue Version muss passen, das Original (frühes Jahr) abwerten
   if (game.typ && y != null && y < game.year - 1) s -= 40;
-  if (cand.added) s += Math.min(5, Math.log10(cand.added + 1)); // Popularität als leichter Tiebreaker
+  if (y == null) s -= 10; // Einträge ohne Datum sind meist Dubletten
+  if (/itch|\bdemo\b|prologue|soundtrack|\bdlc\b/i.test(cand.name + ' ' + cand.slug)) s -= 30;
+  if (/-\d+$/.test(cand.slug) && sim < 1) s -= 5; // Dubletten-Slugs wie „deltarune-3“
+  s += Math.min(12, 3 * Math.log10((cand.added || 0) + 1)); // Haupteinträge sind deutlich populärer
   return { s, sim, dy, y };
 }
 
@@ -169,7 +177,9 @@ async function main() {
       rawgNotes.push(...compare(game, c));
       console.log(`${c.slug}${res.sicher ? '' : ' (unsicher)'}`);
     }
-    game.pruefen = [...manual, ...rawgNotes];
+    // bestätigte RAWG-Hinweise (Feld "bestaetigt") nicht erneut melden
+    const ok = new Set(game.bestaetigt || []);
+    game.pruefen = [...manual, ...rawgNotes.filter((n) => !ok.has(n))];
     collect(report, game, game.pruefen);
     await sleep(250);
   }

@@ -18,10 +18,20 @@
     'Nintendo Switch': 'Switch', 'Nintendo Switch 2': 'Switch 2', 'Meta Quest 3': 'Quest 3',
   };
 
+  const SORTS = [
+    ['', 'Eigene Rangfolge'],
+    ['hours-asc', 'Spielzeit: kurz → lang'],
+    ['hours-desc', 'Spielzeit: lang → kurz'],
+    ['year-desc', 'Jahr: neu → alt'],
+    ['year-asc', 'Jahr: alt → neu'],
+    ['title', 'Titel A–Z'],
+  ];
+  const SORT_KEY = 'story-rangliste-sort';
   const $ = (s) => document.querySelector(s);
   const els = {
     list: $('#list'), progress: $('#progress'), search: $('#search'),
-    fStatus: $('#f-status'), fRating: $('#f-rating'), fPlatform: $('#f-platform'),
+    fStatus: $('#f-status'), fRating: $('#f-rating'), fPlatform: $('#f-platform'), fSort: $('#f-sort'),
+    addBtn: $('#btn-add'), addDlg: $('#add-dlg'), addQ: $('#add-q'), addResults: $('#add-results'), addPos: $('#add-pos'),
     filterInfo: $('#filter-info'), more: $('#btn-more'), poolInfo: $('#pool-info'),
     removed: $('#removed'), removedList: $('#removed-list'), removedCount: $('#removed-count'),
     doneList: $('#done-list'), doneCount: $('#done-count'),
@@ -30,6 +40,8 @@
 
   let DATA = null;          // games.json
   let BY_ID = new Map();
+  let BASE = new Map();     // Titel aus games.json
+  let sortMode = '';
   let state = null;         // { v, order:[], done:[], removed:[], meta:{id:{status,rating}} }
   const open = new Set();   // aufgeklappte Einträge (nur Sitzung)
   const filter = { q: '', status: '', rating: '', platform: '' };
@@ -69,12 +81,34 @@
 
   /* ---------- Zustand ---------- */
   function initialState() {
-    return { v: 1, order: DATA.games.filter((g) => g.liste === 'start').map((g) => g.id), done: [], removed: [], meta: {} };
+    rebuildIndex({});
+    return { v: 1, order: DATA.games.filter((g) => g.liste === 'start').map((g) => g.id), done: [], removed: [], meta: {}, custom: {} };
+  }
+  function rebuildIndex(custom) {
+    BY_ID = new Map([...BASE, ...Object.entries(custom || {})]);
+  }
+  function cleanCustom(c) {
+    const out = {};
+    for (const [id, g] of Object.entries(c && typeof c === 'object' ? c : {})) {
+      if (!/^eigen-[a-z0-9-]+$/.test(id) || !g || typeof g.title !== 'string' || !g.title.trim()) continue;
+      out[id] = {
+        id, liste: 'eigen', eigen: true,
+        title: g.title.trim().slice(0, 120),
+        year: Number.isFinite(+g.year) ? Math.round(+g.year) : null,
+        platforms: (Array.isArray(g.platforms) ? g.platforms : []).filter((p) => DATA.plattformen.includes(p)),
+        genre: typeof g.genre === 'string' && g.genre.trim() ? g.genre.trim().slice(0, 60) : 'Eigener Titel',
+        hours: Number.isFinite(+g.hours) && +g.hours > 0 ? +g.hours : null,
+        story: typeof g.story === 'string' ? g.story.trim().slice(0, 500) : '',
+        pruefen: [], cover: null,
+      };
+    }
+    return out;
   }
   function sanitize(s) {
     const seen = new Set();
     const keep = (id) => BY_ID.has(id) && !seen.has(id) && seen.add(id);
-    const out = { v: 1, order: [], done: [], removed: [], meta: {} };
+    const out = { v: 1, order: [], done: [], removed: [], meta: {}, custom: cleanCustom(s.custom) };
+    rebuildIndex(out.custom);
     out.order = (Array.isArray(s.order) ? s.order : []).filter(keep);
     out.done = (Array.isArray(s.done) ? s.done : []).filter(keep);
     out.removed = (Array.isArray(s.removed) ? s.removed : []).filter(keep);
@@ -156,6 +190,72 @@
     save(); render();
     toast(`„${BY_ID.get(id).title}“ wiederhergestellt (Platz ${state.order.length})`);
   }
+  function insertAt(id, pos) {
+    state.removed = state.removed.filter((x) => x !== id);
+    if (state.done.includes(id)) { state.done = state.done.filter((x) => x !== id); setMeta(id, { rating: null }); }
+    if (meta(id).status === 'kein_interesse') setMeta(id, { status: 'offen', rating: null });
+    if (state.order.includes(id)) return;
+    const n = parseInt(pos, 10);
+    if (Number.isFinite(n) && n >= 1 && n <= state.order.length) state.order.splice(n - 1, 0, id);
+    else state.order.push(id);
+  }
+  function addSpecific(id) {
+    insertAt(id, els.addPos.value);
+    save(); render(); renderAddResults();
+    toast(`„${BY_ID.get(id).title}“ auf Platz ${state.order.indexOf(id) + 1} eingefügt`);
+  }
+  function addCustom() {
+    const f = (n) => document.getElementById(n);
+    const title = f('c-title').value.trim();
+    const year = parseInt(f('c-year').value, 10);
+    if (!title) { toast('Bitte einen Titel eingeben.'); f('c-title').focus(); return; }
+    if (!Number.isFinite(year)) { toast('Bitte ein Erscheinungsjahr eingeben.'); f('c-year').focus(); return; }
+    const norm = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '');
+    const dup = [...BY_ID.values()].find((g) => norm(g.title) === norm(title));
+    if (dup) {
+      toast(`„${dup.title}“ ist schon vorhanden – oben über die Suche hinzufügen.`);
+      els.addQ.value = dup.title; renderAddResults(); return;
+    }
+    if ((year < 2011 || year > 2026) && !confirm(`Das Jahr ${year} liegt ausserhalb von 2011–2026. Trotzdem hinzufügen?`)) return;
+    const platforms = [...document.querySelectorAll('#c-platforms input:checked')].map((i) => i.value);
+    const id = 'eigen-' + Date.now().toString(36);
+    state.custom[id] = cleanCustom({ [id]: {
+      title, year, platforms, genre: f('c-genre').value, hours: parseFloat(String(f('c-hours').value).replace(',', '.')), story: f('c-story').value,
+    } })[id];
+    rebuildIndex(state.custom);
+    insertAt(id, els.addPos.value);
+    save(); render();
+    ['c-title', 'c-year', 'c-genre', 'c-hours', 'c-story'].forEach((n) => { f(n).value = ''; });
+    document.querySelectorAll('#c-platforms input').forEach((i) => { i.checked = false; });
+    toast(`Eigener Titel „${title}“ auf Platz ${state.order.indexOf(id) + 1} eingefügt`);
+  }
+  function deleteCustom(id) {
+    const g = BY_ID.get(id);
+    if (!g || !g.eigen || !confirm(`Eigenen Titel „${g.title}“ endgültig löschen?`)) return;
+    state.removed = state.removed.filter((x) => x !== id);
+    delete state.custom[id]; delete state.meta[id];
+    rebuildIndex(state.custom);
+    save(); render();
+  }
+  function renderAddResults() {
+    const q = els.addQ.value.trim().toLowerCase();
+    const inList = new Set(state.order);
+    const where = (id) => state.done.includes(id) ? 'erledigt' : state.removed.includes(id) ? 'entfernt' : (BY_ID.get(id).liste === 'reserve' ? 'Reserve-Pool' : 'Startliste');
+    const all = [...BY_ID.values()].filter((g) => !inList.has(g.id) && (!q || g.title.toLowerCase().includes(q)));
+    const hits = all.slice(0, 30);
+    els.addResults.innerHTML = hits.length ? hits.map((g) => `<li data-id="${esc(g.id)}">${coverHtml(g)}
+        <div><div class="title">${esc(g.title)}</div><div class="meta">${g.year ?? '?'} · ${esc(g.genre)} · ${where(g.id)}</div></div>
+        <button type="button" data-act="add-one">Hinzufügen</button></li>`).join('') +
+        (all.length > hits.length ? `<li class="muted" style="display:block">… ${all.length - hits.length} weitere – Suche verfeinern.</li>` : '')
+      : `<li class="muted" style="display:block">${q ? 'Kein passender Titel ausserhalb der Liste. Unten als eigenen Titel erfassen.' : 'Alle Titel sind bereits in der Liste.'}</li>`;
+  }
+  function openAdd() {
+    els.addQ.value = ''; els.addPos.value = '';
+    els.addPos.max = state.order.length;
+    renderAddResults();
+    els.addDlg.showModal();
+    setTimeout(() => els.addQ.focus(), 50);
+  }
   function poolCandidates() {
     const used = new Set([...state.order, ...state.done, ...state.removed]);
     const reserve = DATA.games.filter((g) => g.liste === 'reserve' && !used.has(g.id));
@@ -174,7 +274,7 @@
     if (li && li.dataset.id) li.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
   function resetAll() {
-    if (!confirm('Wirklich auf das Original zurücksetzen?\n\nReihenfolge, Status, Wertungen, erledigte und entfernte Titel gehen verloren. (Tipp: vorher exportieren.)')) return;
+    if (!confirm('Wirklich auf das Original zurücksetzen?\n\nReihenfolge, Status, Wertungen, erledigte, entfernte und eigene Titel gehen verloren. (Tipp: vorher exportieren.)')) return;
     state = initialState(); open.clear(); save(); render();
     toast('Liste auf Original zurückgesetzt.');
   }
@@ -193,10 +293,12 @@
       const s = obj && obj.state ? obj.state : obj;
       if (!s || !Array.isArray(s.order)) throw new Error('Kein gültiges Story-Rangliste-Backup.');
       const clean = sanitize(s);
-      if (!confirm(`Import überschreibt die aktuelle Liste.\n\n${clean.order.length} Titel in der Liste, ${clean.done.length} erledigt, ${clean.removed.length} entfernt. Fortfahren?`)) return;
+      const nCustom = Object.keys(clean.custom).length;
+      if (!confirm(`Import überschreibt die aktuelle Liste.\n\n${clean.order.length} Titel in der Liste, ${clean.done.length} erledigt, ${clean.removed.length} entfernt${nCustom ? `, ${nCustom} eigene Titel` : ''}. Fortfahren?`)) { rebuildIndex(state.custom); return; }
       state = clean; open.clear(); save(); render();
       toast('Import erfolgreich.');
     } catch (e) {
+      if (state) rebuildIndex(state.custom);
       toast('Import fehlgeschlagen: ' + e.message);
     }
   }
@@ -233,7 +335,7 @@
       <div class="body">
         <button type="button" class="title-btn" data-act="toggle" aria-expanded="${isOpen}">
           <span class="title">${esc(g.title)}${pr ? '<span class="tag-pruefen">(prüfen)</span>' : ''}<span class="chev" aria-hidden="true"></span></span>
-          <div class="meta">${g.year} · ${esc(g.genre)}${typ} · ${fmtHours(g.hours)}</div>
+          <div class="meta">${g.eigen ? '<span class="tag-eigen">eigen</span> ' : ''}${g.year ?? '?'} · ${esc(g.genre)}${typ}${g.hours != null ? ' · ' + fmtHours(g.hours) : ''}</div>
         </button>
         <div class="controls">
           <select class="sel-status" data-act="status" aria-label="Status">${statusOpts}</select>
@@ -243,9 +345,9 @@
         </div>
       </div>
       <div class="details">
-        <p>${esc(g.story)}</p>
+        ${g.story ? `<p>${esc(g.story)}</p>` : ''}
         <div class="chips">${g.platforms.map((p) => `<span class="chip">${esc(PLATFORM_SHORT[p] || p)}</span>`).join('')}</div>
-        <p class="note">Hauptstory ${fmtHours(g.hours)} · Erschienen ${g.year}</p>
+        <p class="note">${g.hours != null ? `Hauptstory ${fmtHours(g.hours)} · ` : ''}Erschienen ${g.year ?? '?'}${g.eigen ? ' · von dir hinzugefügt' : ''}</p>
         ${g.hinweis ? `<p class="note">ℹ︎ ${esc(g.hinweis)}</p>` : ''}
         ${pr ? `<ul class="pruefen">${g.pruefen.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
       </div>
@@ -254,11 +356,24 @@
 
   function render() {
     const total = state.order.length;
-    const rows = [];
+    let vis = [];
     state.order.forEach((id, i) => {
       const g = BY_ID.get(id);
-      if (g && matches(g)) rows.push(itemHtml(g, i + 1));
+      if (g && matches(g)) vis.push({ g, rank: i + 1 });
     });
+    if (sortMode) {
+      const num = (v, dir) => (v == null ? Infinity : v * dir); // fehlende Werte ans Ende
+      const cmp = {
+        'hours-asc': (a, b) => num(a.g.hours, 1) - num(b.g.hours, 1),
+        'hours-desc': (a, b) => num(a.g.hours, -1) - num(b.g.hours, -1),
+        'year-desc': (a, b) => num(a.g.year, -1) - num(b.g.year, -1),
+        'year-asc': (a, b) => num(a.g.year, 1) - num(b.g.year, 1),
+        'title': (a, b) => a.g.title.localeCompare(b.g.title, 'de', { sensitivity: 'base' }),
+      }[sortMode];
+      vis.sort((a, b) => cmp(a, b) || a.rank - b.rank);
+    }
+    const rows = vis.map(({ g, rank }) => itemHtml(g, rank));
+    els.list.classList.toggle('sorted', !!sortMode);
     els.list.innerHTML = rows.length ? rows.join('') :
       `<li class="empty">${total ? 'Keine Titel passen zum Filter.' : 'Die Liste ist leer – füge mit „+10 Titel“ neue hinzu.'}</li>`;
 
@@ -269,8 +384,12 @@
       `<b>${c.gespielt}</b> gespielt · <b>${c.video_geschaut}</b> Video geschaut · <b>${c.nachholen}</b> nachholen · ` +
       `<b>${c.video_geplant}</b> Video geplant · <b>${c.offen}</b> offen <span class="muted">(${total} in der Liste, ${state.done.length} erledigt)</span>`;
 
-    els.filterInfo.hidden = !filterActive();
-    if (filterActive()) els.filterInfo.textContent = `${rows.length} von ${total} Titeln angezeigt – Nummern zeigen den Gesamtrang.`;
+    const info = [];
+    if (filterActive()) info.push(`${rows.length} von ${total} Titeln angezeigt`);
+    if (sortMode) info.push(`sortiert nach ${SORTS.find(([k]) => k === sortMode)[1]} – Ziehen ist aus, die Nummern zeigen weiterhin deine Rangfolge`);
+    else if (filterActive()) info.push('Nummern zeigen den Gesamtrang');
+    els.filterInfo.hidden = !info.length;
+    els.filterInfo.textContent = info.join(' · ');
 
     const pool = poolCandidates().length;
     els.more.disabled = false;
@@ -291,7 +410,7 @@
     els.removedList.innerHTML = state.removed.length ? state.removed.map((id) => {
       const g = BY_ID.get(id);
       return `<li data-id="${esc(id)}">${coverHtml(g)}<div><div class="title">${esc(g.title)}</div><div class="meta">${g.year} · ${esc(g.genre)}</div></div>
-        <button type="button" data-act="restore">Wiederherstellen</button></li>`;
+        <div class="done-ctl"><button type="button" data-act="restore">Wiederherstellen</button>${g.eigen ? '<button type="button" data-act="delete-custom" title="Eigenen Titel endgültig löschen">Löschen</button>' : ''}</div></li>`;
     }).join('') : '<li class="muted" style="display:block">Noch keine Titel entfernt.</li>';
   }
 
@@ -379,9 +498,24 @@
     els.removedList.addEventListener('click', (e) => {
       const b = e.target.closest('[data-act="restore"]');
       if (b) restoreItem(b.closest('li').dataset.id);
+      const d = e.target.closest('[data-act="delete-custom"]');
+      if (d) deleteCustom(d.closest('li').dataset.id);
     });
 
     els.more.addEventListener('click', addTen);
+    els.addBtn.addEventListener('click', openAdd);
+    els.addQ.addEventListener('input', renderAddResults);
+    els.addResults.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-act="add-one"]');
+      if (b) addSpecific(b.closest('li').dataset.id);
+    });
+    $('#c-save').addEventListener('click', addCustom);
+    els.addDlg.addEventListener('click', (e) => { if (e.target === els.addDlg) els.addDlg.close(); });
+    els.fSort.addEventListener('change', () => {
+      sortMode = els.fSort.value;
+      try { localStorage.setItem(SORT_KEY, sortMode); } catch (e) { /* egal */ }
+      render();
+    });
     $('#btn-reset').addEventListener('click', () => { els.menu.open = false; resetAll(); });
     $('#btn-export').addEventListener('click', () => { els.menu.open = false; exportJson(); });
     $('#btn-import').addEventListener('click', () => { els.menu.open = false; els.file.click(); });
@@ -407,6 +541,11 @@
       RATINGS.map(([k, l]) => `<option value="${k}">${l}</option>`).join('') + '<option value="ohne">Ohne Wertung</option>';
     els.fPlatform.innerHTML = '<option value="">Alle Plattformen</option>' +
       DATA.plattformen.map((p) => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
+    els.fSort.innerHTML = SORTS.map(([k, l]) => `<option value="${k}">${k ? l : 'Sortierung: ' + l}</option>`).join('');
+    try { const sm = localStorage.getItem(SORT_KEY) || ''; if (SORTS.some(([k]) => k === sm)) sortMode = sm; } catch (e) { /* egal */ }
+    els.fSort.value = sortMode;
+    $('#c-platforms').innerHTML = DATA.plattformen.map((p) =>
+      `<label><input type="checkbox" value="${esc(p)}"> ${esc(PLATFORM_SHORT[p] || p)}</label>`).join('');
   }
 
   /* ---------- Drag & Drop (Maus + Touch über Pointer Events) ---------- */
@@ -414,6 +553,7 @@
 
   function onDragStart(e) {
     const handle = e.target.closest('[data-drag]');
+    if (sortMode) { if (handle) toast('Ziehen nur in der eigenen Rangfolge möglich – Sortierung zurücksetzen.'); return; }
     if (!handle || (e.pointerType === 'mouse' && e.button !== 0)) return;
     const li = handle.closest('.item');
     e.preventDefault();
@@ -510,7 +650,8 @@
       els.list.innerHTML = '<li class="empty">games.json konnte nicht geladen werden. (Lokal bitte über einen Webserver öffnen, nicht per Doppelklick.)</li>';
       return;
     }
-    BY_ID = new Map(DATA.games.map((g) => [g.id, g]));
+    BASE = new Map(DATA.games.map((g) => [g.id, g]));
+    BY_ID = new Map(BASE);
     state = load();
     fillFilters();
     bindEvents();

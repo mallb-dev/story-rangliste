@@ -3,6 +3,10 @@
 Statische Web-App (ohne Backend), gehostet auf GitHub Pages.
 
 Titel mit Status „Bereits gespielt“ oder „Video geschaut“ **und** Wertung verlassen die Rangliste automatisch und landen im Bereich „Erledigt“. Dort lässt sich die Wertung ändern; „Zurück“ holt den Titel ans Listenende (Wertung wird gelöscht).
+**Sortierung:** Über das Feld „Sortierung“ lässt sich die Ansicht nach Spielzeit, Jahr oder Titel ordnen. Das ändert nur die Anzeige, die eigene Rangfolge (Nummern) bleibt bestehen. Ziehen ist nur in der eigenen Rangfolge möglich.
+
+**Titel hinzufügen:** „+ Titel hinzufügen“ sucht im Reserve-Pool sowie in entfernten und erledigten Titeln und fügt den gewählten Titel an einer frei wählbaren Position ein. Fehlt ein Spiel ganz, lässt es sich als eigener Titel erfassen (ohne Cover). Eigene Titel liegen nur im Browser (localStorage) bzw. im JSON-Export, nicht in `games.json`. „Zurücksetzen“ löscht sie.
+
 Live: https://mallb-dev.github.io/story-rangliste/ (nach Einrichtung, siehe unten)
 
 | Datei | Zweck |

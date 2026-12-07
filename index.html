@@ -30,6 +30,7 @@
       <select id="f-status" aria-label="Filter Status"></select>
       <select id="f-rating" aria-label="Filter Wertung"></select>
       <select id="f-platform" aria-label="Filter Plattform"></select>
+      <select id="f-sort" aria-label="Sortierung"></select>
     </div>
     <p id="filter-info" class="filter-info" hidden></p>
   </div>
@@ -38,6 +39,7 @@
     <ol id="list" class="list" aria-label="Rangliste"></ol>
     <div class="actions">
       <button type="button" id="btn-more" class="primary">+10 Titel</button>
+      <button type="button" id="btn-add" class="secondary">+ Titel hinzufügen</button>
       <span id="pool-info" class="muted"></span>
     </div>
 
@@ -56,6 +58,31 @@
     <p>Spieldaten-Abgleich und Cover: <a href="https://rawg.io" target="_blank" rel="noopener">RAWG</a> (rawg.io)</p>
     <p class="muted">Video-Links öffnen eine YouTube-Suche. Deine Liste wird nur lokal in diesem Browser gespeichert – für andere Geräte Export/Import nutzen.</p>
   </footer>
+
+  <dialog id="add-dlg" class="dlg" aria-labelledby="add-h">
+    <div class="dlg-head">
+      <h2 id="add-h">Titel hinzufügen</h2>
+      <button type="button" class="icon-btn" onclick="this.closest('dialog').close()" aria-label="Schliessen">✕</button>
+    </div>
+    <div class="dlg-pos">
+      <label for="add-pos">Einfügen an Position</label>
+      <input id="add-pos" type="number" inputmode="numeric" min="1" placeholder="Ende">
+    </div>
+    <input id="add-q" type="search" placeholder="Titel suchen (Reserve-Pool, entfernt, erledigt) …" autocomplete="off" aria-label="Titel suchen">
+    <ul id="add-results" class="removed-list add-results"></ul>
+    <details class="custom-form">
+      <summary>Nicht dabei? Eigenen Titel erfassen</summary>
+      <div class="form-grid">
+        <label class="full">Titel* <input id="c-title" type="text" maxlength="120" autocomplete="off"></label>
+        <label>Jahr* <input id="c-year" type="number" inputmode="numeric" min="1970" max="2030" placeholder="2024"></label>
+        <label>Spielzeit (h) <input id="c-hours" type="text" inputmode="decimal" placeholder="15"></label>
+        <label class="full">Genre <input id="c-genre" type="text" maxlength="60" placeholder="z. B. Action-Adventure"></label>
+        <fieldset class="full"><legend>Plattformen</legend><div id="c-platforms" class="checks"></div></fieldset>
+        <label class="full">Kurzbeschreibung (ohne Spoiler) <textarea id="c-story" rows="2" maxlength="500"></textarea></label>
+      </div>
+      <button type="button" id="c-save" class="primary">Eigenen Titel hinzufügen</button>
+    </details>
+  </dialog>
 
   <input type="file" id="file-import" accept="application/json,.json" hidden>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
